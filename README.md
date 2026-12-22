@@ -1,4 +1,6 @@
-# Nordic tech hiring, December 2026
+<!-- below: kept as is by the weekly update -->
+
+## Nordic tech hiring, December 2026
 
 Who posts tech jobs in Sweden, Norway, Denmark and Finland: employers hiring for themselves, or agencies and consultancies?
 
@@ -15,9 +17,9 @@ Of 858 open tech roles on 22 December 2026, 501 came from agencies and consultan
 
 A role open in two countries counts in both, so the country rows add up to more than the total.
 
-Full report with charts: https://hiring.marginnotes.me/reports/nordic-tech-december-2026/
+Full report with charts: https://hiring.marginnotes.me/reports/nordic-tech-december-2026/?ref=gh-nordic
 
-## The data
+### The data
 
 [`nordic-tech-hiring-december-2026.csv`](nordic-tech-hiring-december-2026.csv) is one long table with the columns `section`, `item`, `metric` and `value`.
 
@@ -38,14 +40,14 @@ d = pd.read_csv("nordic-tech-hiring-december-2026.csv")
 d[(d.section == "employer") & (d.metric == "in_house_roles")].sort_values("value", ascending=False).head(20)
 ```
 
-## Method
+### Method
 
 1. We read the public job boards of employers on nine recruiting systems (Teamtailor, SmartRecruiters, Greenhouse, Recruitee, Lever, Ashby, Personio, Workable, Workday). 1,076 boards had 10,932 open ads in the four countries.
 2. 1,288 ads had a tech job title. We removed 111 that were not tech jobs or were internships, sales roles or open applications, 159 published over a year ago, 48 from aggregators, AI-training gigs and boards that post one remote job country after country, and 29 on test boards.
 3. We counted repeats once (83 removed). The same title at the same place stays as separate roles only if the ad texts differ.
 4. We labelled every company and read through all the names by hand. Each is either a direct employer, or an agency or consultancy (recruiters, staffing firms, IT and engineering consultancies, digital agencies).
 
-## Limits
+### Limits
 
 - This is not a random sample or the whole market. Employers on other systems are missing, and so are many public-sector jobs.
 - Five firms posted 242 of the 501 agency and consultancy roles. Without them the share is 42.0%.
@@ -54,8 +56,8 @@ d[(d.section == "employer") & (d.metric == "in_house_roles")].sort_values("value
 
 Job titles and links are not included here.
 
-## License
+### License
 
-[CC BY 4.0](LICENSE). Credit "Hiring in Europe" and link to the report.
+[CC BY 4.0](LICENSE) for the December aggregates and `roles.csv`. Credit "Hiring in Europe" and link to the report. The weekly lists link to the employers' own ads, which remain theirs.
 
 Useful to you? [Buy me a coffee](https://buymeacoffee.com/wikssq).
