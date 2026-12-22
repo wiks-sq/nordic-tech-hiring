@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-22",
+ "method": "Each row read by hand against every open Platsbanken ad mentioning the employer plus the closest titles from any advertiser. Numbers = position in sample_2026-12-22.json.",
+ "found_wrong": {
+  "6": "anonymous recruiter ad, employer not named",
+  "9": "another company's ad (Majority)",
+  "10": "another company's ad (H&M)",
+  "11": "another company's ad (Telavox, names BankID as an integration)",
+  "12": "anonymous recruiter ad, employer not named",
+  "13": "another company's ad (Workday)",
+  "28": "another company's ad, 'dbt' is the data tool",
+  "31": "another company's ad (Majority)",
+  "33": "anonymous recruiter ad, employer not named",
+  "34": "another company's ad (Gelato)",
+  "36": "another company's ad (Workday)",
+  "41": "different role at the same employer",
+  "53": "anonymous recruiter ad, employer not named",
+  "54": "another company's ad (lists Neo4j as investor and in tech stack)",
+  "59": "different role at the same employer",
+  "60": "different role at the same employer",
+  "61": "anonymous recruiter ad, employer not named"
+ },
+ "anonymous_recruiter_ads": [
+  "6",
+  "12",
+  "33",
+  "53",
+  "61"
+ ],
+ "found_better_ad": {
+  "14": "31768031",
+  "56": "31665486",
+  "46": "31893259",
+  "29": "31821282"
+ },
+ "notfound_wrong": {
+  "20": "31853765"
+ }
+}

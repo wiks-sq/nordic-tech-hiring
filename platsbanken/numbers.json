@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-22",
+ "ads": 46031,
+ "roles": 199,
+ "employers": 76,
+ "auto_nf": 134,
+ "auto_found": 65,
+ "checked": 125,
+ "found_checked": 65,
+ "found_wrong": 17,
+ "nf_checked": 60,
+ "nf_wrong": 1,
+ "nf": 150,
+ "share": 0.7537688442211056,
+ "low": 0.6991650591764598,
+ "high": 0.7568088279529795,
+ "anon": 5,
+ "share_if_anon_are_matches": 0.7286432160804021,
+ "emp_ci": [
+  0.6545454545454545,
+  0.845360824742268
+ ],
+ "emp_none_found": 53,
+ "emp_all_found": 13,
+ "top5": {
+  "names": [
+   "Truecaller",
+   "Vattenfall",
+   "H&M Group",
+   "Neo4j",
+   "Epidemic Sound"
+  ],
+  "roles": 51,
+  "share_without": 0.7635135135135135
+ },
+ "age": [
+  {
+   "name": "0-30",
+   "n": 88,
+   "nf": 58,
+   "employers": 48
+  },
+  {
+   "name": "31-90",
+   "n": 65,
+   "nf": 50,
+   "employers": 36
+  },
+  {
+   "name": "90+",
+   "n": 46,
+   "nf": 42,
+   "employers": 23
+  }
+ ],
+ "type": [
+  {
+   "name": "dev",
+   "n": 85,
+   "nf": 70,
+   "employers": 45
+  },
+  {
+   "name": "data",
+   "n": 46,
+   "nf": 36,
+   "employers": 24
+  },
+  {
+   "name": "cloud",
+   "n": 24,
+   "nf": 15,
+   "employers": 20
+  },
+  {
+   "name": "sec",
+   "n": 16,
+   "nf": 9,
+   "employers": 12
+  },
+  {
+   "name": "it",
+   "n": 16,
+   "nf": 11,
+   "employers": 11
+  },
+  {
+   "name": "emb",
+   "n": 12,
+   "nf": 9,
+   "employers": 11
+  }
+ ],
+ "city": [
+  {
+   "name": "Stockholm",
+   "n": 110,
+   "nf": 85,
+   "employers": 46
+  },
+  {
+   "name": "Göteborg",
+   "n": 12,
+   "nf": 7,
+   "employers": 5
+  },
+  {
+   "name": "Malmö",
+   "n": 21,
+   "nf": 20,
+   "employers": 8
+  },
+  {
+   "name": "other",
+   "n": 56,
+   "nf": 38,
+   "employers": 26
+  }
+ ],
+ "size": [
+  {
+   "name": "1",
+   "n": 32,
+   "nf": 25,
+   "employers": 32
+  },
+  {
+   "name": "2-4",
+   "n": 92,
+   "nf": 70,
+   "employers": 35
+  },
+  {
+   "name": "5+",
+   "n": 75,
+   "nf": 55,
+   "employers": 9
+  }
+ ]
+}
