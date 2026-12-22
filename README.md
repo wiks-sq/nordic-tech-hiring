@@ -2,6 +2,8 @@
 
 A new list every week: tech roles that employers published on their own job boards, with agencies and consultancies removed. Each role links to the employer's own ad.
 
+**Not on Platsbanken:** for 134 of the 199 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), we found no matching ad on Platsbanken on 22 December. We do not check LinkedIn.
+
 ## Week of 14–20 December 2026
 
 38 roles at 31 employers. Download: [CSV](editions/2026-12-21.csv). Also on the web, in [English](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic) and [Swedish](https://hiring.marginnotes.me/nordic-tech/sv/?ref=gh-nordic).
