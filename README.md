@@ -43,7 +43,7 @@ d[(d.section == "employer") & (d.metric == "in_house_roles")].sort_values("value
 1. We read the public job boards of employers on nine recruiting systems (Teamtailor, SmartRecruiters, Greenhouse, Recruitee, Lever, Ashby, Personio, Workable, Workday). 1,076 boards had 10,932 open ads in the four countries.
 2. 1,288 ads had a tech job title. We removed 111 that were not tech jobs or were internships, sales roles or open applications, 159 published over a year ago, 48 from aggregators, AI-training gigs and boards that post one remote job country after country, and 29 on test boards.
 3. We counted repeats once (83 removed). The same title at the same place stays as separate roles only if the ad texts differ.
-4. We labelled every company and read through all the names by hand: a direct employer, or as an agency or consultancy (recruiters, staffing firms, IT and engineering consultancies, digital agencies).
+4. We labelled every company and read through all the names by hand. Each is either a direct employer, or an agency or consultancy (recruiters, staffing firms, IT and engineering consultancies, digital agencies).
 
 ## Limits
 
