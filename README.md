@@ -2,11 +2,16 @@
 
 A new list every week: tech roles that employers published on their own job boards, with agencies and consultancies removed. Each role links to the employer's own ad.
 
-**Not on Platsbanken:** for 134 of the 199 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), we found no matching ad on Platsbanken on 22 December. We do not check LinkedIn.
+**Rekrytera inom IT i Sverige?** Tre sidor på svenska (siffror från 22 december 2026):
+- [Bemanningsföretag inom IT i Sverige, flest IT-annonser](sverige/bemanningsforetag-it-sverige.md)
+- [Lediga IT-tjänster som har legat ute längst](sverige/lediga-it-tjanster-ute-langst.md)
+- [Tech-jobb som inte finns på Platsbanken](platsbanken/README.md)
 
-**Ny studie / new study (22 Dec 2026):** [Hur många tech-jobb finns inte på Platsbanken?](platsbanken/) · [sv](https://hiring.marginnotes.me/reports/platsbanken-tech-2026/) · [en](https://hiring.marginnotes.me/reports/platsbanken-tech-2026/en/)
+*In English: short Swedish pages on IT staffing firms, the longest-open IT jobs and tech roles missing from Platsbanken.*
 
-Week of 14–20 December 2026
+**Not on Platsbanken:** for 148 of the 199 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), we found no matching ad on Platsbanken on 22 December. We do not check LinkedIn.
+
+## Week of 14–20 December 2026
 
 38 roles at 31 employers. Download: [CSV](editions/2026-12-21.csv). Also on the web, in [English](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic) and [Swedish](https://hiring.marginnotes.me/nordic-tech/sv/?ref=gh-nordic).
 
