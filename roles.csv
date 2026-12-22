@@ -1,0 +1,859 @@
+company,group,countries,area,role_type,days_since_published,job_system
+120ft Factory,direct,SE,Stockholm area,"Cloud, platform and IT operations",89,ashby
+3Shape,direct,DK,Copenhagen area,Embedded and hardware,13,teamtailor
+4C Strategies,direct,SE,Stockholm area,Data and AI,92,teamtailor
+4C Strategies,direct,SE,Malmö and Lund,Software development,62,teamtailor
+Aarke,direct,SE,Stockholm area,Data and AI,5,teamtailor
+Advenica,direct,SE,Malmö and Lund,Embedded and hardware,48,teamtailor
+Advenica,direct,SE,Malmö and Lund,Embedded and hardware,75,teamtailor
+Advenica,direct,SE,Malmö and Lund,Embedded and hardware,223,teamtailor
+Advenica,direct,SE,Malmö and Lund,Test and QA,21,teamtailor
+Aimo,direct,SE,Stockholm area,"Cloud, platform and IT operations",42,teamtailor
+Alfa eCare,direct,SE,Malmö and Lund,Data and AI,28,teamtailor
+Alif Semiconductor,direct,FI,Oulu,Embedded and hardware,197,lever
+Alif Semiconductor,direct,FI,Oulu,Embedded and hardware,200,lever
+Alight,direct,FI,Helsinki area,Engineering managers and tech leads,60,teamtailor
+AlphaSense,direct,FI,Helsinki area,Software development,189,greenhouse
+Ambea,direct,SE,Stockholm area,Data and AI,50,teamtailor
+Antaros Medical,direct,SE,Gothenburg area,Software development,1,teamtailor
+Anyfin,direct,SE,Stockholm area,"Cloud, platform and IT operations",50,teamtailor
+Anyfin,direct,SE,Stockholm area,Data and AI,18,teamtailor
+Anyfin,direct,SE,Stockholm area,Data and AI,56,teamtailor
+Anyfin,direct,SE,Stockholm area,Engineering managers and tech leads,54,teamtailor
+Anyfin,direct,SE,Stockholm area,Software development,223,teamtailor
+AnywhereNow,direct,SE,Remote or no city given,Software development,72,recruitee
+Apotea,direct,SE,Stockholm area,"Cloud, platform and IT operations",15,teamtailor
+Arcesium,direct,SE,Stockholm area,"Cloud, platform and IT operations",186,greenhouse
+Ascom,direct,SE,Gothenburg area,Architects and business systems,4,teamtailor
+Ascom,direct,SE,Stockholm area,"Cloud, platform and IT operations",13,teamtailor
+Ascom,direct,SE,Gothenburg area,Embedded and hardware,44,teamtailor
+Ascom,direct,SE,Gothenburg area,Software development,62,teamtailor
+Attendo Sverige,direct,SE,Stockholm area,"Cloud, platform and IT operations",35,teamtailor
+Autoproff,direct,DK,Vejle,Engineering managers and tech leads,176,greenhouse
+Avanza,direct,SE,Stockholm area,"Cloud, platform and IT operations",25,teamtailor
+Avanza,direct,SE,Stockholm area,"Cloud, platform and IT operations",116,teamtailor
+Avanza,direct,SE,Stockholm area,Security,4,teamtailor
+AVEVA,direct,DK,Copenhagen area,Software development,,workday
+Bambuser,direct,SE,Stockholm area,Software development,26,teamtailor
+Bankdata,direct,DK,Fredericia,"Cloud, platform and IT operations",5,teamtailor
+Bankdata,direct,DK,Aarhus,"Cloud, platform and IT operations",15,teamtailor
+Bankdata,direct,DK,Aarhus,"Cloud, platform and IT operations",110,teamtailor
+Bankdata,direct,DK,Fredericia,Data and AI,19,teamtailor
+Bankdata,direct,DK,Silkeborg,Data and AI,88,teamtailor
+Bankdata,direct,DK,Silkeborg,Data and AI,88,teamtailor
+Bankdata,direct,DK,Fredericia,Engineering managers and tech leads,8,teamtailor
+Bankdata,direct,DK,Silkeborg,Engineering managers and tech leads,43,teamtailor
+Bankdata,direct,DK,Silkeborg,Software development,5,teamtailor
+Bankdata,direct,DK,Silkeborg,Software development,5,teamtailor
+Bankdata,direct,DK,Fredericia,Software development,11,teamtailor
+Bankdata,direct,DK,Aarhus,Software development,13,teamtailor
+Bankdata,direct,DK,Fredericia,Software development,14,teamtailor
+Bankdata,direct,DK,Aarhus,Software development,148,teamtailor
+Bankgirot,direct,SE,Stockholm area,"Cloud, platform and IT operations",91,teamtailor
+BankID,direct,SE,Stockholm area,"Cloud, platform and IT operations",36,teamtailor
+BankID,direct,SE,Stockholm area,Data and AI,34,teamtailor
+BankID,direct,SE,Malmö and Lund,Software development,42,teamtailor
+BankID,direct,SE,Malmö and Lund,Software development,42,teamtailor
+BankID,direct,SE,Stockholm area,Test and QA,42,teamtailor
+Bannerflow,direct,SE,Stockholm area,Data and AI,27,teamtailor
+Bannerflow,direct,SE,Stockholm area,Software development,264,teamtailor
+Bertelsmann,direct,SE,Varberg,Software development,14,smartrecruiters
+Betsson,direct,SE,Stockholm area,Data and AI,6,greenhouse
+Betsson,direct,SE,Stockholm area,Data and AI,117,greenhouse
+Betsson,direct,SE,Stockholm area,Data and AI,117,greenhouse
+Betsson,direct,SE,Stockholm area,Engineering managers and tech leads,19,greenhouse
+BEUMER Group,direct,DK,Aarhus,Data and AI,19,smartrecruiters
+BEUMER Group,direct,DK,Aarhus,Software development,6,smartrecruiters
+BEUMER Group,direct,DK,Aarhus,Software development,22,smartrecruiters
+Biotage,direct,SE,Uppsala,Embedded and hardware,32,teamtailor
+Bitrefill,direct,SE,Stockholm area,Engineering managers and tech leads,29,teamtailor
+Bitrefill,direct,SE,Stockholm area,Software development,7,teamtailor
+Bitrefill,direct,SE,Stockholm area,Software development,60,teamtailor
+Bokio,direct,SE,Gothenburg area,Software development,110,teamtailor
+BookBeat,direct,SE,Stockholm area,Data and AI,21,teamtailor
+BookBeat,direct,SE,Stockholm area,Test and QA,22,teamtailor
+Boozt,direct,SE,Helsingborg,"Cloud, platform and IT operations",49,teamtailor
+Boozt,direct,DK,Copenhagen area,Software development,35,teamtailor
+Bosch Group,direct,SE,Tranås,Software development,42,smartrecruiters
+Bosch Group,direct,SE,Tranås,Software development,55,smartrecruiters
+Bosch Group,direct,SE,Tranås,Software development,98,smartrecruiters
+Bruks,direct,SE,Arbrå,Embedded and hardware,14,teamtailor
+Cambio,direct,SE,Linköping,"Cloud, platform and IT operations",25,teamtailor
+Cambio,direct,SE,Linköping,"Cloud, platform and IT operations",42,teamtailor
+Cambio,direct,SE,Linköping,"Cloud, platform and IT operations",81,teamtailor
+Canonical,direct,SE NO DK FI,Stockholm area,Software development,264,greenhouse
+Caspeco,direct,SE,Uppsala,Engineering managers and tech leads,15,teamtailor
+Caspeco,direct,SE,Uppsala,Software development,15,teamtailor
+CDON Group,direct,SE,Stockholm area,"Cloud, platform and IT operations",42,teamtailor
+CDON Group,direct,SE,Stockholm area,Data and AI,340,teamtailor
+Centiro,direct,SE,Borås,Software development,11,teamtailor
+Centiro,direct,SE,Borås,Software development,42,teamtailor
+Centiro,direct,SE,Borås,Software development,55,teamtailor
+Cerve,direct,SE,Remote or no city given,Software development,251,ashby
+Chainalysis,direct,DK,Aarhus,Software development,117,ashby
+Chainalysis,direct,DK,Aarhus,Software development,117,ashby
+Charge Amps,direct,SE,Stockholm area,Software development,22,teamtailor
+Charge Amps,direct,SE,Stockholm area,Software development,34,teamtailor
+Cimcorp,direct,FI,Ulvila,Architects and business systems,29,smartrecruiters
+Clavister,direct,SE,Örnsköldsvik,"Cloud, platform and IT operations",13,teamtailor
+Clavister,direct,SE,Stockholm area,Security,1,teamtailor
+Clavister,direct,SE,Stockholm area,Security,40,teamtailor
+Clear Street,direct,SE,Umeå,Software development,138,greenhouse
+Cognite,direct,NO,Oslo area,Engineering managers and tech leads,8,greenhouse
+Cognite,direct,NO,Oslo area,Security,1,greenhouse
+Cognite,direct,NO,Oslo area,Software development,11,greenhouse
+Cognite,direct,NO,Oslo area,Software development,34,greenhouse
+Cognite,direct,NO,Oslo area,Software development,46,greenhouse
+Cognite,direct,NO,Oslo area,Software development,61,greenhouse
+Cognite,direct,NO,Oslo area,Software development,71,greenhouse
+Corti,direct,DK,Copenhagen area,Data and AI,32,ashby
+Corti,direct,DK,Copenhagen area,Software development,20,ashby
+Cota Robotics,direct,SE,Stockholm area,Embedded and hardware,81,ashby
+Cota Robotics,direct,SE,Stockholm area,Software development,39,ashby
+Danske Spil,direct,DK,Copenhagen area,Data and AI,27,teamtailor
+Danske Spil,direct,DK,Copenhagen area,Software development,5,teamtailor
+DBT,direct,SE,Stockholm area,"Cloud, platform and IT operations",33,teamtailor
+DBT,direct,SE,Stockholm area,Data and AI,33,teamtailor
+DBT,direct,SE,Stockholm area,Data and AI,33,teamtailor
+DHIS2,direct,NO,Oslo area,Software development,20,smartrecruiters
+DHIS2,direct,NO,Oslo area,Software development,20,smartrecruiters
+Dittmar & Indrenius,direct,FI,Helsinki area,"Cloud, platform and IT operations",1,teamtailor
+DNV Imatis,direct,NO,Porsgrunn,"Cloud, platform and IT operations",49,teamtailor
+Doktor.se,direct,SE,Stockholm area,"Cloud, platform and IT operations",19,teamtailor
+Doktor.se,direct,SE,Stockholm area,"Cloud, platform and IT operations",19,teamtailor
+Done,direct,SE,Stockholm area,Software development,41,teamtailor
+E2E Group (Enklare),direct,SE,Stockholm area,Software development,39,teamtailor
+E2E Group (Enklare),direct,SE,Stockholm area,Software development,39,teamtailor
+E2E Group (Enklare),direct,SE,Stockholm area,Software development,189,teamtailor
+Easee,direct,NO,Stavanger,Embedded and hardware,130,teamtailor
+Edukatus Alliance,direct,SE,Umeå,"Cloud, platform and IT operations",29,teamtailor
+Elastic,direct,DK,Remote or no city given,Architects and business systems,63,greenhouse
+Elastic,direct,NO,Remote or no city given,Software development,15,greenhouse
+Elastic,direct,NO,Remote or no city given,Software development,32,greenhouse
+Elastic,direct,NO,Remote or no city given,Software development,32,greenhouse
+Elastic,direct,NO,Remote or no city given,Software development,41,greenhouse
+Elastic,direct,NO,Remote or no city given,Software development,41,greenhouse
+Embark Studios,direct,SE,Stockholm area,Engineering managers and tech leads,28,teamtailor
+Embark Studios,direct,SE,Stockholm area,Engineering managers and tech leads,119,teamtailor
+Endra,direct,SE,Stockholm area,Software development,24,ashby
+Enfuce,direct,FI,Helsinki area,Data and AI,36,teamtailor
+Enode,direct,NO,Remote or no city given,Engineering managers and tech leads,118,ashby
+Enode,direct,NO,Remote or no city given,Software development,151,ashby
+Epidemic Sound,direct,SE,Stockholm area,Data and AI,32,ashby
+Epidemic Sound,direct,SE,Stockholm area,Data and AI,175,ashby
+Epidemic Sound,direct,SE,Stockholm area,Engineering managers and tech leads,57,ashby
+Epidemic Sound,direct,SE,Stockholm area,Security,22,ashby
+Epidemic Sound,direct,SE,Stockholm area,Software development,7,ashby
+Epidemic Sound,direct,SE,Stockholm area,Software development,21,ashby
+Epidemic Sound,direct,SE,Stockholm area,Software development,63,ashby
+Epidemic Sound,direct,SE,Stockholm area,Software development,81,ashby
+Epiminds,direct,SE,Stockholm area,Data and AI,106,teamtailor
+Epiminds,direct,SE,Stockholm area,Software development,106,teamtailor
+EQT,direct,SE,Stockholm area,Architects and business systems,203,greenhouse
+EQT,direct,SE,Stockholm area,Data and AI,20,greenhouse
+Etraveli Group,direct,SE,Gothenburg area,"Cloud, platform and IT operations",288,teamtailor
+Etraveli Group,direct,SE,Gothenburg area,Data and AI,1,teamtailor
+Etraveli Group,direct,SE,Gothenburg area,Data and AI,7,teamtailor
+Etraveli Group,direct,SE,Gothenburg area,Data and AI,48,teamtailor
+Etraveli Group,direct,SE,Stockholm area,Data and AI,78,teamtailor
+Etraveli Group,direct,SE,Gothenburg area,Software development,33,teamtailor
+Etraveli Group,direct,SE,Gothenburg area,Software development,47,teamtailor
+Euro Accident Sverige,direct,SE,Stockholm area,"Cloud, platform and IT operations",189,teamtailor
+Everfield,direct,DK,Randers,"Cloud, platform and IT operations",15,ashby
+Everone,direct,SE,Stockholm area,Data and AI,15,teamtailor
+Evidensia Djursjukvård,direct,SE,Stockholm area,Data and AI,5,teamtailor
+Evidensia Djursjukvård,direct,SE,Stockholm area,Data and AI,11,teamtailor
+Evolution,direct,SE,Stockholm area,Software development,68,smartrecruiters
+Evolution,direct,SE,Stockholm area,Software development,130,smartrecruiters
+Evolution,direct,SE,Stockholm area,Software development,193,smartrecruiters
+Evolution,direct,SE,Stockholm area,Software development,193,smartrecruiters
+evroc,direct,SE,Stockholm area,Software development,69,teamtailor
+Fair Group,direct,NO,Oslo area,Software development,47,teamtailor
+Fairlo,direct,SE,Stockholm area,Data and AI,41,teamtailor
+Fairlo,direct,SE,Stockholm area,Data and AI,53,teamtailor
+Fairlo,direct,SE,Stockholm area,Software development,49,teamtailor
+Fastighets AB Balder,direct,SE,Gothenburg area,Architects and business systems,209,teamtailor
+Fenix Outdoor,direct,SE,Själevad,Data and AI,5,teamtailor
+Filed,direct,SE,Stockholm area,Data and AI,113,teamtailor
+Filed,direct,SE,Stockholm area,Data and AI,113,teamtailor
+Filed,direct,SE,Stockholm area,Software development,113,teamtailor
+Filed,direct,SE,Stockholm area,Software development,113,teamtailor
+Filed,direct,SE,Stockholm area,Software development,114,teamtailor
+Filed,direct,SE,Stockholm area,Software development,114,teamtailor
+Flightradar24,direct,SE,Stockholm area,Engineering managers and tech leads,134,teamtailor
+Formpipe,direct,SE,Linköping,Engineering managers and tech leads,7,teamtailor
+Forza Football,direct,SE,Gothenburg area,Software development,219,teamtailor
+Freda,direct,SE,Stockholm area,Software development,200,ashby
+Fremtind,direct,NO,Oslo area,Data and AI,56,teamtailor
+Gapwaves,direct,SE,Gothenburg area,Embedded and hardware,4,teamtailor
+Gelato,direct,SE,Stockholm area,Security,47,ashby
+Grafana Labs,direct,SE,Remote or no city given,"Cloud, platform and IT operations",176,greenhouse
+Grafana Labs,direct,SE,Remote or no city given,Data and AI,20,greenhouse
+Grafana Labs,direct,SE,Remote or no city given,Security,13,greenhouse
+H&M Group,direct,SE,Stockholm area,Data and AI,1,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Data and AI,18,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Data and AI,27,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Data and AI,29,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Engineering managers and tech leads,14,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Engineering managers and tech leads,20,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Engineering managers and tech leads,26,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Engineering managers and tech leads,56,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Security,1,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Security,27,smartrecruiters
+H&M Group,direct,SE,Stockholm area,Software development,4,smartrecruiters
+Heimstaden,direct,NO,Oslo area,Data and AI,6,smartrecruiters
+HYPE Innovation,direct,FI,Helsinki area,Software development,70,personio
+IMC,direct,DK,Aarhus,"Cloud, platform and IT operations",68,greenhouse
+IMC,direct,DK,Aarhus,Software development,144,greenhouse
+IMC,direct,DK,Aarhus,Software development,155,greenhouse
+Inpay,direct,DK,Copenhagen area,Data and AI,44,lever
+Inpay,direct,DK,Copenhagen area,Security,13,lever
+Inter IKEA Group,direct,SE,Malmö and Lund,"Cloud, platform and IT operations",13,smartrecruiters
+Inter IKEA Group,direct,SE,Malmö and Lund,Engineering managers and tech leads,5,smartrecruiters
+Inter IKEA Group,direct,SE,Älmhult,Engineering managers and tech leads,13,smartrecruiters
+JYSK,direct,DK,Aarhus,Architects and business systems,21,smartrecruiters
+JYSK,direct,DK,Aarhus,Data and AI,48,smartrecruiters
+JYSK,direct,DK,Aarhus,Software development,28,smartrecruiters
+Keyfactor,direct,SE,Stockholm area,Software development,48,greenhouse
+Keyfactor,direct,SE,Stockholm area,Test and QA,120,greenhouse
+Konecranes,direct,FI,Hyvinkää,Data and AI,41,smartrecruiters
+Magnet Forensics,direct,SE,Gothenburg area,Data and AI,224,lever
+Mediplast,direct,SE,Malmö and Lund,"Cloud, platform and IT operations",131,recruitee
+Mentimeter,direct,SE,Stockholm area,Software development,78,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Security,20,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Security,20,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Software development,7,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Software development,34,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Software development,34,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Software development,35,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Software development,61,greenhouse
+Mozilla,direct,SE FI,Remote or no city given,Software development,61,greenhouse
+Neo4j,direct,SE,Malmö and Lund,"Cloud, platform and IT operations",148,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Data and AI,70,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Engineering managers and tech leads,118,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Security,6,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Security,196,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Software development,48,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Software development,68,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Software development,106,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Software development,106,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Software development,109,greenhouse
+Neo4j,direct,SE,Malmö and Lund,Software development,291,greenhouse
+Nordhealth,direct,FI,Helsinki area,"Cloud, platform and IT operations",24,teamtailor
+Nordhealth,direct,FI,Helsinki area,Engineering managers and tech leads,60,teamtailor
+Nordhealth,direct,FI,Helsinki area,Software development,47,teamtailor
+Otter,direct,DK,Aarhus,Software development,287,greenhouse
+Oura,direct,FI,Helsinki area,Data and AI,53,greenhouse
+Oura,direct,FI,Helsinki area,Engineering managers and tech leads,34,greenhouse
+Oura,direct,FI,Helsinki area,Software development,13,greenhouse
+Pacera,direct,SE,Stockholm area,"Cloud, platform and IT operations",91,teamtailor
+Pacera,direct,SE FI,Stockholm area,Software development,111,teamtailor
+Qube Research & Technologies,direct,DK,Aarhus,Software development,159,greenhouse
+Rebtel,direct,SE,Remote or no city given,Engineering managers and tech leads,4,greenhouse
+Rebtel,direct,SE,Remote or no city given,Software development,53,greenhouse
+Recorded Future,direct,SE,Gothenburg area,"Cloud, platform and IT operations",19,greenhouse
+Recorded Future,direct,SE,Gothenburg area,"Cloud, platform and IT operations",152,greenhouse
+Recorded Future,direct,SE,Gothenburg area,Security,288,greenhouse
+Recorded Future,direct,SE,Remote or no city given,Software development,19,greenhouse
+Recorded Future,direct,SE,Remote or no city given,Software development,19,greenhouse
+RELEX Solutions,direct,FI,Helsinki area,Security,106,greenhouse
+RELEX Solutions,direct,FI,Helsinki area,Security,110,greenhouse
+Roku,direct,DK,Aarhus,Software development,22,greenhouse
+Scandit,direct,FI,Tampere,Data and AI,109,greenhouse
+Scandit,direct,FI,Tampere,Software development,1,greenhouse
+Simula,direct,NO,Oslo area,"Cloud, platform and IT operations",21,greenhouse
+Smartly,direct,FI,Helsinki area,Data and AI,77,greenhouse
+Smartly,direct,FI,Helsinki area,Data and AI,194,greenhouse
+Smartly,direct,FI,Helsinki area,Data and AI,319,greenhouse
+Smartly,direct,FI,Helsinki area,Engineering managers and tech leads,134,greenhouse
+Smartly,direct,FI,Helsinki area,Security,12,greenhouse
+Smartly,direct,FI,Helsinki area,Software development,286,greenhouse
+Sobi,direct,SE,Stockholm area,"Cloud, platform and IT operations",54,smartrecruiters
+Spektr,direct,DK,Copenhagen area,"Cloud, platform and IT operations",70,greenhouse
+Spektr,direct,DK,Copenhagen area,Data and AI,69,greenhouse
+Spektr,direct,DK,Copenhagen area,Test and QA,69,greenhouse
+Sportradar,direct,NO,Trondheim,Engineering managers and tech leads,27,smartrecruiters
+Sportradar,direct,NO,Trondheim,Software development,5,smartrecruiters
+Stark,direct,SE,Stockholm area,"Cloud, platform and IT operations",12,greenhouse
+Stark,direct,SE,Stockholm area,Embedded and hardware,77,greenhouse
+Statkraft,direct,NO,Oslo area,Architects and business systems,8,smartrecruiters
+Statkraft,direct,NO,Oslo area,"Cloud, platform and IT operations",26,smartrecruiters
+Statkraft,direct,NO,Oslo area,Data and AI,14,smartrecruiters
+Supermetrics,direct,FI,Helsinki area,"Cloud, platform and IT operations",63,greenhouse
+Sveriges a-kassor,direct,SE,Stockholm area,Architects and business systems,13,recruitee
+Swish,direct,SE,Stockholm area,"Cloud, platform and IT operations",1,teamtailor
+Swish,direct,SE,Stockholm area,"Cloud, platform and IT operations",8,teamtailor
+Swish,direct,SE,Stockholm area,Data and AI,20,teamtailor
+Swish,direct,SE,Stockholm area,Software development,118,teamtailor
+Teamtailor,direct,SE,Stockholm area,Software development,69,teamtailor
+Tenable,direct,DK,Remote or no city given,Security,7,greenhouse
+Tether,direct,DK,Remote or no city given,Software development,63,recruitee
+Tether,direct,SE,Remote or no city given,Software development,69,recruitee
+Tier1asset,direct,DK,Svenstrup,"Cloud, platform and IT operations",7,recruitee
+Tomra,direct,NO,Oslo area,Engineering managers and tech leads,1,smartrecruiters
+Trackman,direct,DK,Copenhagen area,"Cloud, platform and IT operations",11,recruitee
+Trackman,direct,DK,Copenhagen area,"Cloud, platform and IT operations",167,recruitee
+Trackman,direct,DK,Copenhagen area,Data and AI,70,recruitee
+Trackman,direct,DK,Copenhagen area,Embedded and hardware,237,recruitee
+Trackman,direct,DK,Copenhagen area,Software development,12,recruitee
+Trackman,direct,DK,Copenhagen area,Software development,19,recruitee
+Trackman,direct,DK,Copenhagen area,Software development,67,recruitee
+TransPerfect,direct,SE,Uppsala,Software development,228,recruitee
+Truecaller,direct,SE,Remote or no city given,"Cloud, platform and IT operations",13,greenhouse
+Truecaller,direct,SE,Remote or no city given,Data and AI,25,greenhouse
+Truecaller,direct,SE,Remote or no city given,Data and AI,41,greenhouse
+Truecaller,direct,SE,Stockholm area,Data and AI,167,greenhouse
+Truecaller,direct,SE,Stockholm area,Data and AI,172,greenhouse
+Truecaller,direct,SE,Stockholm area,Data and AI,172,greenhouse
+Truecaller,direct,SE,Stockholm area,Data and AI,173,greenhouse
+Truecaller,direct,SE,Stockholm area,Data and AI,188,greenhouse
+Truecaller,direct,SE,Remote or no city given,Engineering managers and tech leads,12,greenhouse
+Truecaller,direct,SE,Remote or no city given,Engineering managers and tech leads,172,greenhouse
+Truecaller,direct,SE,Remote or no city given,Security,172,greenhouse
+Truecaller,direct,SE,Remote or no city given,Software development,123,greenhouse
+Truecaller,direct,SE,Remote or no city given,Software development,124,greenhouse
+Truecaller,direct,SE,Stockholm area,Software development,173,greenhouse
+Truecaller,direct,SE,Stockholm area,Software development,188,greenhouse
+Ubiquiti,direct,SE,Stockholm area,"Cloud, platform and IT operations",293,greenhouse
+Ubiquiti,direct,SE,Stockholm area,Embedded and hardware,118,greenhouse
+Ubiquiti,direct,SE,Stockholm area,Software development,145,greenhouse
+Ubiquiti,direct,SE,Stockholm area,Software development,147,greenhouse
+Ubiquiti,direct,SE,Stockholm area,Software development,147,greenhouse
+Ubiquiti,direct,SE,Stockholm area,Software development,293,greenhouse
+Ubisoft,direct,SE,Malmö and Lund,Software development,27,smartrecruiters
+Ubisoft,direct,SE,Malmö and Lund,Software development,42,smartrecruiters
+Upright Project,direct,FI,Helsinki area,Software development,214,lever
+Vattenfall,direct,SE,Stockholm area,Architects and business systems,1,smartrecruiters
+Vattenfall,direct,SE,Stockholm area,Architects and business systems,21,smartrecruiters
+Vattenfall,direct,SE,Stockholm area,Architects and business systems,26,smartrecruiters
+Vattenfall,direct,SE,Stockholm area,Architects and business systems,132,smartrecruiters
+Vattenfall,direct,SE,Nyköping,"Cloud, platform and IT operations",5,smartrecruiters
+Vattenfall,direct,SE,Stockholm area,Data and AI,4,smartrecruiters
+Vattenfall,direct,SE,Uppsala,Embedded and hardware,6,smartrecruiters
+Vattenfall,direct,SE,Stockholm area,Security,4,smartrecruiters
+Vattenfall,direct,SE,Uppsala,Software development,1,smartrecruiters
+Vattenfall,direct,SE,Stockholm area,Software development,69,smartrecruiters
+Veo,direct,DK,Copenhagen area,"Cloud, platform and IT operations",277,lever
+Veo,direct,DK,Copenhagen area,Data and AI,92,lever
+Veo,direct,DK,Copenhagen area,Engineering managers and tech leads,18,lever
+Veo,direct,DK,Copenhagen area,Security,128,lever
+Veo,direct,DK,Copenhagen area,Security,128,lever
+Veo,direct,DK,Copenhagen area,Software development,15,lever
+Veo,direct,DK,Copenhagen area,Software development,41,lever
+Veo,direct,DK,Copenhagen area,Software development,74,lever
+Veo,direct,DK,Copenhagen area,Software development,74,lever
+Veo,direct,DK,Copenhagen area,Software development,214,lever
+Veo,direct,DK,Copenhagen area,Software development,291,lever
+Veo,direct,DK,Copenhagen area,Software development,313,lever
+Wolt,direct,FI,Helsinki area,Engineering managers and tech leads,48,greenhouse
+Wolt,direct,FI,Helsinki area,Engineering managers and tech leads,82,greenhouse
+Wolt,direct,FI,Helsinki area,Engineering managers and tech leads,85,greenhouse
+Wolt,direct,FI,Helsinki area,Software development,6,greenhouse
+Wolt,direct,FI,Helsinki area,Software development,109,greenhouse
+Yubico,direct,SE,Stockholm area,"Cloud, platform and IT operations",154,greenhouse
+Yubico,direct,SE,Stockholm area,Embedded and hardware,126,greenhouse
+Yubico,direct,SE,Stockholm area,Security,321,greenhouse
+Yubico,direct,SE,Stockholm area,Software development,217,greenhouse
+Zeta Global,direct,DK,Copenhagen area,Data and AI,13,greenhouse
+Zeta Global,direct,DK,Copenhagen area,Data and AI,55,greenhouse
+A-hub,agency_or_consultancy,SE,Helsingborg,Architects and business systems,85,teamtailor
+A-hub,agency_or_consultancy,SE,Helsingborg,"Cloud, platform and IT operations",34,teamtailor
+A-hub,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",130,teamtailor
+A-hub,agency_or_consultancy,SE,Stockholm area,Data and AI,298,teamtailor
+A-hub,agency_or_consultancy,SE,Gothenburg area,Embedded and hardware,15,teamtailor
+A-hub,agency_or_consultancy,SE,Örebro,Embedded and hardware,27,teamtailor
+A-hub,agency_or_consultancy,SE,Karlskoga,Embedded and hardware,35,teamtailor
+A-hub,agency_or_consultancy,SE,Karlskoga,Embedded and hardware,42,teamtailor
+A-hub,agency_or_consultancy,SE,Ludvika,Embedded and hardware,76,teamtailor
+A-hub,agency_or_consultancy,SE,Västerås,Embedded and hardware,109,teamtailor
+A-hub,agency_or_consultancy,SE,Västerås,Software development,7,teamtailor
+A-hub,agency_or_consultancy,SE,Västerås,Software development,28,teamtailor
+A-hub,agency_or_consultancy,SE,Malmö and Lund,Software development,74,teamtailor
+A-hub,agency_or_consultancy,SE,Malmö and Lund,Software development,85,teamtailor
+A-hub,agency_or_consultancy,SE,Malmö and Lund,Test and QA,5,teamtailor
+A-hub,agency_or_consultancy,SE,Örebro,Test and QA,27,teamtailor
+Accigo,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",61,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,1,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,4,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,34,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,49,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,50,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,55,teamtailor
+Adavo AB,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,89,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,103,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,176,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,179,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,181,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",39,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",91,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",98,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",103,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",103,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",175,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Data and AI,25,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Data and AI,29,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Data and AI,56,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Data and AI,77,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Data and AI,103,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Data and AI,127,teamtailor
+Adavo AB,agency_or_consultancy,SE,Gothenburg area,Embedded and hardware,34,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Engineering managers and tech leads,42,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Engineering managers and tech leads,42,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Security,7,teamtailor
+Adavo AB,agency_or_consultancy,SE,Gothenburg area,Security,34,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Security,40,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Security,62,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Security,111,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,1,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,22,teamtailor
+Adavo AB,agency_or_consultancy,SE,Gothenburg area,Software development,33,teamtailor
+Adavo AB,agency_or_consultancy,SE,Gothenburg area,Software development,34,teamtailor
+Adavo AB,agency_or_consultancy,SE,Gothenburg area,Software development,34,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,40,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,42,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,49,teamtailor
+Adavo AB,agency_or_consultancy,SE,Malmö and Lund,Software development,78,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,91,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,103,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,103,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,105,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,126,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,175,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Software development,180,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Test and QA,5,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Test and QA,20,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Test and QA,50,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Test and QA,103,teamtailor
+Adavo AB,agency_or_consultancy,SE,Stockholm area,Test and QA,116,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,Architects and business systems,113,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",4,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",26,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",28,teamtailor
+Advania,agency_or_consultancy,SE,Enköping,"Cloud, platform and IT operations",189,teamtailor
+Advania,agency_or_consultancy,SE,Enköping,"Cloud, platform and IT operations",189,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",195,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,Data and AI,57,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,Data and AI,57,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,Data and AI,57,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,Data and AI,265,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,Security,57,teamtailor
+Advania,agency_or_consultancy,NO,Oslo area,Software development,12,teamtailor
+Advania,agency_or_consultancy,SE,Stockholm area,Software development,57,teamtailor
+AFRY,agency_or_consultancy,NO,Oslo area,Architects and business systems,4,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Architects and business systems,22,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",12,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",70,smartrecruiters
+AFRY,agency_or_consultancy,NO,Oslo area,Data and AI,4,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Data and AI,12,smartrecruiters
+AFRY,agency_or_consultancy,SE,Malmö and Lund,Data and AI,15,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Embedded and hardware,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Embedded and hardware,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Embedded and hardware,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Embedded and hardware,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Embedded and hardware,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Embedded and hardware,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Gothenburg area,Embedded and hardware,11,smartrecruiters
+AFRY,agency_or_consultancy,SE,Gothenburg area,Embedded and hardware,11,smartrecruiters
+AFRY,agency_or_consultancy,SE,Örebro,Embedded and hardware,11,smartrecruiters
+AFRY,agency_or_consultancy,SE,Örebro,Embedded and hardware,11,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,11,smartrecruiters
+AFRY,agency_or_consultancy,SE,Västerås,Embedded and hardware,12,smartrecruiters
+AFRY,agency_or_consultancy,SE,Västerås,Embedded and hardware,12,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,12,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Embedded and hardware,14,smartrecruiters
+AFRY,agency_or_consultancy,SE,Jönköping,Embedded and hardware,19,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,22,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,25,smartrecruiters
+AFRY,agency_or_consultancy,SE,Jönköping,Embedded and hardware,41,smartrecruiters
+AFRY,agency_or_consultancy,SE,Trollhättan,Embedded and hardware,169,smartrecruiters
+AFRY,agency_or_consultancy,SE,Uppsala,Engineering managers and tech leads,5,smartrecruiters
+AFRY,agency_or_consultancy,SE,Gothenburg area,Engineering managers and tech leads,15,smartrecruiters
+AFRY,agency_or_consultancy,NO,Oslo area,Engineering managers and tech leads,15,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Engineering managers and tech leads,22,smartrecruiters
+AFRY,agency_or_consultancy,NO,Oslo area,Security,4,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Software development,1,smartrecruiters
+AFRY,agency_or_consultancy,SE,Karlskoga,Software development,4,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Software development,5,smartrecruiters
+AFRY,agency_or_consultancy,SE,Uppsala,Software development,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Linköping,Software development,7,smartrecruiters
+AFRY,agency_or_consultancy,SE,Gothenburg area,Software development,27,smartrecruiters
+AFRY,agency_or_consultancy,SE,Gothenburg area,Software development,27,smartrecruiters
+AFRY,agency_or_consultancy,SE,Trollhättan,Software development,32,smartrecruiters
+AFRY,agency_or_consultancy,SE,Jönköping,Software development,55,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Software development,70,smartrecruiters
+AFRY,agency_or_consultancy,SE,Gothenburg area,Software development,89,smartrecruiters
+AFRY,agency_or_consultancy,SE,Åmål,Software development,256,smartrecruiters
+AFRY,agency_or_consultancy,SE,Stockholm area,Test and QA,6,smartrecruiters
+Agio,agency_or_consultancy,SE,Stockholm area,Data and AI,19,teamtailor
+Agio,agency_or_consultancy,SE,Luleå,Data and AI,119,teamtailor
+Agio,agency_or_consultancy,SE,Kiruna,Software development,298,teamtailor
+Agreat,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",49,teamtailor
+Agreat,agency_or_consultancy,SE,Stockholm area,Data and AI,57,teamtailor
+Akqa,agency_or_consultancy,SE,Gothenburg area,Software development,112,greenhouse
+Antire,agency_or_consultancy,NO,Oslo area,Data and AI,57,recruitee
+Ants,agency_or_consultancy,SE,Stockholm area,Architects and business systems,15,teamtailor
+Ants,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,70,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",63,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",82,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",183,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Data and AI,12,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Data and AI,20,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Data and AI,92,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Data and AI,286,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Data and AI,321,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Engineering managers and tech leads,71,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Security,47,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,47,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,54,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,57,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,63,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,113,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,139,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,182,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,246,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,259,teamtailor
+Ants,agency_or_consultancy,SE,Stockholm area,Software development,266,teamtailor
+Applus IDIADA,agency_or_consultancy,SE,Gothenburg area,Software development,82,smartrecruiters
+AQ Engineering,agency_or_consultancy,SE,Västerås,Software development,1,teamtailor
+Aranya AB,agency_or_consultancy,SE,Stockholm area,Security,21,teamtailor
+Aranya AB,agency_or_consultancy,SE,Gothenburg area,Security,251,teamtailor
+Assessit,agency_or_consultancy,NO,Oslo area,Architects and business systems,11,teamtailor
+Assessit,agency_or_consultancy,NO,Stavanger,Embedded and hardware,8,teamtailor
+Assessit,agency_or_consultancy,NO,Stavanger,Embedded and hardware,179,teamtailor
+Assessit,agency_or_consultancy,NO,Oslo area,Security,137,teamtailor
+Assessit,agency_or_consultancy,NO,Oslo area,Test and QA,11,teamtailor
+Assessit,agency_or_consultancy,NO,Oslo area,Test and QA,11,teamtailor
+Astek Sweden AB,agency_or_consultancy,SE,Gothenburg area,"Cloud, platform and IT operations",123,teamtailor
+Astek Sweden AB,agency_or_consultancy,SE,Jönköping,Embedded and hardware,113,teamtailor
+Astek Sweden AB,agency_or_consultancy,SE,Linköping,Embedded and hardware,287,teamtailor
+Astek Sweden AB,agency_or_consultancy,SE,Linköping,Software development,113,teamtailor
+Astek Sweden AB,agency_or_consultancy,SE,Linköping,Software development,133,teamtailor
+Astek Sweden AB,agency_or_consultancy,SE,Linköping,Software development,293,teamtailor
+Avo Consulting,agency_or_consultancy,NO,Bergen,Data and AI,118,teamtailor
+Avo Consulting,agency_or_consultancy,NO,Bergen,Software development,118,teamtailor
+Axians,agency_or_consultancy,SE,Östersund,Software development,200,teamtailor
+B3 Consulting Group,agency_or_consultancy,SE,Stockholm area,Data and AI,25,teamtailor
+B3 Consulting Group,agency_or_consultancy,SE,Stockholm area,Data and AI,90,teamtailor
+BearingPoint Denmark,agency_or_consultancy,DK,Copenhagen area,Data and AI,21,teamtailor
+Bemannia,agency_or_consultancy,SE,Norrköping,"Cloud, platform and IT operations",1,teamtailor
+Bemannia,agency_or_consultancy,SE,Norrköping,"Cloud, platform and IT operations",4,teamtailor
+Birn+Partners,agency_or_consultancy,SE,Uppsala,"Cloud, platform and IT operations",75,teamtailor
+BitSim NOW part of Prevas AB,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,211,teamtailor
+Cabeza,agency_or_consultancy,SE,Malmö and Lund,"Cloud, platform and IT operations",34,teamtailor
+Cabeza,agency_or_consultancy,SE,Malmö and Lund,Embedded and hardware,48,teamtailor
+CAG,agency_or_consultancy,SE,Stockholm area,Data and AI,67,teamtailor
+CAG,agency_or_consultancy,SE,Stockholm area,Data and AI,174,teamtailor
+Capto HR,agency_or_consultancy,SE,Uppsala,Software development,43,teamtailor
+Castra,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,8,teamtailor
+Castra,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,71,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Architects and business systems,75,teamtailor
+Castra,agency_or_consultancy,SE,Linköping,Architects and business systems,96,teamtailor
+Castra,agency_or_consultancy,SE,Linköping,Architects and business systems,97,teamtailor
+Castra,agency_or_consultancy,SE,Karlstad,Architects and business systems,103,teamtailor
+Castra,agency_or_consultancy,SE,Linköping,Architects and business systems,158,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Architects and business systems,284,teamtailor
+Castra,agency_or_consultancy,SE,Nykoping,"Cloud, platform and IT operations",6,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",21,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",34,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",74,teamtailor
+Castra,agency_or_consultancy,SE,Linköping,"Cloud, platform and IT operations",106,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",118,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",202,teamtailor
+Castra,agency_or_consultancy,SE,Gothenburg area,Data and AI,8,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Data and AI,25,teamtailor
+Castra,agency_or_consultancy,SE,Linköping,Data and AI,158,teamtailor
+Castra,agency_or_consultancy,SE,Gothenburg area,Data and AI,172,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Data and AI,217,teamtailor
+Castra,agency_or_consultancy,SE,Linköping,Embedded and hardware,159,teamtailor
+Castra,agency_or_consultancy,SE,Gothenburg area,Embedded and hardware,166,teamtailor
+Castra,agency_or_consultancy,SE,Linköping,Security,158,teamtailor
+Castra,agency_or_consultancy,SE,Gothenburg area,Security,162,teamtailor
+Castra,agency_or_consultancy,SE,Nykoping,Software development,6,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Software development,34,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Software development,34,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Software development,34,teamtailor
+Castra,agency_or_consultancy,SE,Västerås,Software development,76,teamtailor
+Castra,agency_or_consultancy,SE,Stockholm area,Software development,95,teamtailor
+Castra,agency_or_consultancy,SE,Jönköping,Software development,106,teamtailor
+cbs Corporate Business Solutions GmbH,agency_or_consultancy,FI,Helsinki area,Architects and business systems,141,recruitee
+cbs Corporate Business Solutions GmbH,agency_or_consultancy,FI,Helsinki area,Architects and business systems,225,recruitee
+cbs Corporate Business Solutions GmbH,agency_or_consultancy,FI,Helsinki area,Architects and business systems,294,recruitee
+Centio,agency_or_consultancy,SE,Vällingby,Software development,14,teamtailor
+Cepheo,agency_or_consultancy,DK,Copenhagen area,Architects and business systems,214,teamtailor
+Cepheo,agency_or_consultancy,NO,Bergen,Data and AI,169,teamtailor
+Codento,agency_or_consultancy,SE NO,Stockholm area,Data and AI,46,teamtailor
+Columbus,agency_or_consultancy,NO,Oslo area,Architects and business systems,201,teamtailor
+Columbus,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,203,teamtailor
+Columbus,agency_or_consultancy,SE,Stockholm area,Architects and business systems,214,teamtailor
+Columbus,agency_or_consultancy,SE NO DK,Stockholm area,Data and AI,197,teamtailor
+Columbus,agency_or_consultancy,SE,Stockholm area,Data and AI,214,teamtailor
+Combine,agency_or_consultancy,SE,Gothenburg area,"Cloud, platform and IT operations",183,teamtailor
+Combine,agency_or_consultancy,SE,Gothenburg area,Software development,210,teamtailor
+Combine,agency_or_consultancy,SE,Linköping,Software development,242,teamtailor
+Combitech Oy,agency_or_consultancy,FI,Jyväskylä,Software development,13,teamtailor
+Combitech Oy,agency_or_consultancy,FI,Jyväskylä,Software development,13,teamtailor
+Computas (Norge),agency_or_consultancy,NO,Trondheim,Software development,70,teamtailor
+Computas (Norge),agency_or_consultancy,NO,Oslo area,Software development,95,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",11,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",15,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",15,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",21,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",42,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,Data and AI,12,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,Data and AI,34,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,Security,84,teamtailor
+Computer Sweden Recruitment,agency_or_consultancy,SE,Stockholm area,Software development,8,teamtailor
+Consat,agency_or_consultancy,SE,Partille,"Cloud, platform and IT operations",8,teamtailor
+Consat,agency_or_consultancy,SE,Gothenburg area,Embedded and hardware,189,teamtailor
+Consat,agency_or_consultancy,SE,Partille,Embedded and hardware,200,teamtailor
+Consat,agency_or_consultancy,SE,Partille,Software development,43,teamtailor
+Context&,agency_or_consultancy,DK,Aarhus,"Cloud, platform and IT operations",21,recruitee
+Coody,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Data and AI,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Data and AI,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Data and AI,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Software development,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Software development,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Software development,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Software development,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Software development,215,teamtailor
+Coody,agency_or_consultancy,SE,Stockholm area,Software development,215,teamtailor
+CR Group Nordic AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,244,teamtailor
+CR Group Nordic AB,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",193,teamtailor
+CR Group Nordic AB,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,55,teamtailor
+CR Group Nordic AB,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,215,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Data and AI,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Data and AI,319,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,1,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,2,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,5,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,5,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Security,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Software development,6,teamtailor
+Cruit AS,agency_or_consultancy,NO,Oslo area,Software development,322,teamtailor
+Cyber Instincts AB,agency_or_consultancy,SE,Stockholm area,Data and AI,13,teamtailor
+Cyber Instincts AB,agency_or_consultancy,SE,Stockholm area,Security,1,teamtailor
+Cyber Instincts AB,agency_or_consultancy,SE,Gothenburg area,Security,13,teamtailor
+Cyber Instincts AB,agency_or_consultancy,SE,Stockholm area,Security,13,teamtailor
+Cyber Instincts AB,agency_or_consultancy,SE,Gothenburg area,Security,13,teamtailor
+Dalelven Produktutveckling AB,agency_or_consultancy,SE,Borlänge,Embedded and hardware,12,teamtailor
+Delartech,agency_or_consultancy,NO,Oslo area,"Cloud, platform and IT operations",106,greenhouse
+Deloitte,agency_or_consultancy,FI,Helsinki area,Architects and business systems,5,smartrecruiters
+Deloitte,agency_or_consultancy,SE,Stockholm area,Architects and business systems,11,smartrecruiters
+Deloitte,agency_or_consultancy,SE,Stockholm area,Architects and business systems,124,smartrecruiters
+Deloitte,agency_or_consultancy,DK,Copenhagen area,Software development,4,smartrecruiters
+Deloitte,agency_or_consultancy,DK,Copenhagen area,Software development,11,smartrecruiters
+Delorean,agency_or_consultancy,SE,Stockholm area,Software development,287,teamtailor
+Devoteam,agency_or_consultancy,SE,Stockholm area,Architects and business systems,78,smartrecruiters
+Devoteam,agency_or_consultancy,DK,Copenhagen area,"Cloud, platform and IT operations",113,smartrecruiters
+Devoteam,agency_or_consultancy,DK,Copenhagen area,Data and AI,4,smartrecruiters
+Devoteam,agency_or_consultancy,DK,Copenhagen area,Data and AI,4,smartrecruiters
+Devoteam,agency_or_consultancy,DK,Copenhagen area,Data and AI,4,smartrecruiters
+Devoteam,agency_or_consultancy,DK,Copenhagen area,Data and AI,4,smartrecruiters
+Devoteam,agency_or_consultancy,SE DK,Stockholm area,Data and AI,35,smartrecruiters
+Dialect,agency_or_consultancy,SE,Malmö and Lund,Security,5,teamtailor
+Dialect,agency_or_consultancy,SE,Malmö and Lund,Security,5,teamtailor
+DirSys AB,agency_or_consultancy,SE,Gothenburg area,Security,127,teamtailor
+Ed:Za,agency_or_consultancy,SE,Norrköping,"Cloud, platform and IT operations",47,teamtailor
+Ed:Za,agency_or_consultancy,SE,Linköping,"Cloud, platform and IT operations",74,teamtailor
+Ed:Za,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",190,teamtailor
+Ed:Za,agency_or_consultancy,SE,Stockholm area,Data and AI,172,teamtailor
+Ed:Za,agency_or_consultancy,SE,Linköping,Embedded and hardware,68,teamtailor
+Ed:Za,agency_or_consultancy,SE,Stockholm area,Embedded and hardware,190,teamtailor
+Ed:Za,agency_or_consultancy,SE,Stockholm area,Test and QA,11,teamtailor
+Ed:Za,agency_or_consultancy,SE,Stockholm area,Test and QA,190,teamtailor
+Edge of Talent,agency_or_consultancy,SE,Stockholm area,Data and AI,159,teamtailor
+Edge of Talent,agency_or_consultancy,SE,Stockholm area,Software development,109,teamtailor
+Eidra,agency_or_consultancy,SE,Stockholm area,Data and AI,218,teamtailor
+Eidra,agency_or_consultancy,SE,Stockholm area,Data and AI,239,teamtailor
+Eidra,agency_or_consultancy,SE,Gothenburg area,Software development,47,teamtailor
+Eidra,agency_or_consultancy,SE,Stockholm area,Software development,61,teamtailor
+Eidra,agency_or_consultancy,SE,Gothenburg area,Software development,201,teamtailor
+Embriq,agency_or_consultancy,SE,Gothenburg area,Software development,43,teamtailor
+Endava,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",11,smartrecruiters
+Envidan Denmark,agency_or_consultancy,DK,Silkeborg,Architects and business systems,1,teamtailor
+epical,agency_or_consultancy,SE,Stockholm area,Data and AI,70,teamtailor
+Fellowmind Denmark A/S,agency_or_consultancy,DK,Aarhus,Architects and business systems,5,teamtailor
+Fellowmind Denmark A/S,agency_or_consultancy,DK,Aarhus,Security,34,teamtailor
+Finders Seekers' Client,agency_or_consultancy,FI,Helsinki area,Data and AI,4,teamtailor
+Firstrate Consulting,agency_or_consultancy,NO,Oslo area,Architects and business systems,316,teamtailor
+Framna,agency_or_consultancy,SE,Gothenburg area,"Cloud, platform and IT operations",62,teamtailor
+Framna,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",109,teamtailor
+Framna,agency_or_consultancy,SE,Östersund,"Cloud, platform and IT operations",127,teamtailor
+Framna,agency_or_consultancy,SE,Gothenburg area,Software development,28,teamtailor
+Framna,agency_or_consultancy,SE,Stockholm area,Software development,92,teamtailor
+Friday Vibes,agency_or_consultancy,SE,Stockholm area,Data and AI,190,teamtailor
+Friday Vibes,agency_or_consultancy,SE,Stockholm area,Data and AI,301,teamtailor
+Fröjd,agency_or_consultancy,SE,Stockholm area,Software development,11,teamtailor
+Game Boost - Leveling Up Game Production Everywhere,agency_or_consultancy,SE,Stockholm area,Software development,312,teamtailor
+Game Boost - Leveling Up Game Production Everywhere,agency_or_consultancy,SE,Stockholm area,Software development,321,teamtailor
+Gapps,agency_or_consultancy,FI,Helsinki area,Security,84,teamtailor
+GESHDO,agency_or_consultancy,SE,Malmö and Lund,Architects and business systems,238,teamtailor
+Gigstep,agency_or_consultancy,SE,Hässleholm,"Cloud, platform and IT operations",8,teamtailor
+Gigstep,agency_or_consultancy,SE,Flemingsberg,"Cloud, platform and IT operations",11,teamtailor
+Gigstep,agency_or_consultancy,SE,Karlskrona,"Cloud, platform and IT operations",20,teamtailor
+Gigstep,agency_or_consultancy,SE,Malmö and Lund,Test and QA,141,teamtailor
+Implement Consulting Group,agency_or_consultancy,DK,Hellerup,Data and AI,5,smartrecruiters
+Implement Consulting Group,agency_or_consultancy,DK,Hellerup,Security,85,smartrecruiters
+Implement Consulting Group,agency_or_consultancy,DK,Hellerup,Software development,165,smartrecruiters
+Invensity Group,agency_or_consultancy,SE,Gothenburg area,"Cloud, platform and IT operations",56,personio
+Kantega,agency_or_consultancy,NO,Oslo area,Data and AI,34,recruitee
+Kantega,agency_or_consultancy,NO,Trondheim,Data and AI,39,recruitee
+Nagarro,agency_or_consultancy,DK,Remote or no city given,Architects and business systems,8,smartrecruiters
+Nagarro,agency_or_consultancy,DK,Copenhagen area,Architects and business systems,19,smartrecruiters
+Netcompany,agency_or_consultancy,DK,Copenhagen area,"Cloud, platform and IT operations",5,smartrecruiters
+Netcompany,agency_or_consultancy,DK,Copenhagen area,"Cloud, platform and IT operations",8,smartrecruiters
+Netcompany,agency_or_consultancy,DK,Copenhagen area,Data and AI,21,smartrecruiters
+Netlight,agency_or_consultancy,NO,Oslo area,"Cloud, platform and IT operations",25,lever
+Norrin Oy,agency_or_consultancy,SE FI,Stockholm area,Architects and business systems,75,recruitee
+Norrin Oy,agency_or_consultancy,SE,Stockholm area,Data and AI,77,recruitee
+Norrin Oy,agency_or_consultancy,SE FI,Stockholm area,Data and AI,77,recruitee
+Norrin Oy,agency_or_consultancy,SE,Stockholm area,Data and AI,77,recruitee
+Norrin Oy,agency_or_consultancy,FI,Helsinki area,Data and AI,195,recruitee
+Norrin Oy,agency_or_consultancy,FI,Helsinki area,Data and AI,216,recruitee
+Norrin Oy,agency_or_consultancy,SE FI,Stockholm area,Software development,71,recruitee
+PA Consulting,agency_or_consultancy,DK,Copenhagen area,Architects and business systems,41,smartrecruiters
+PA Consulting,agency_or_consultancy,DK,Copenhagen area,Architects and business systems,137,smartrecruiters
+Radeptus,agency_or_consultancy,SE,Malmö and Lund,Embedded and hardware,81,teamtailor
+Radeptus,agency_or_consultancy,SE,Malmö and Lund,Embedded and hardware,82,teamtailor
+Radeptus,agency_or_consultancy,SE,Malmö and Lund,Engineering managers and tech leads,229,teamtailor
+Ramboll,agency_or_consultancy,DK,Silkeborg,Architects and business systems,4,smartrecruiters
+Ramboll,agency_or_consultancy,DK,Copenhagen area,Security,5,smartrecruiters
+Ramboll,agency_or_consultancy,DK,Aarhus,Software development,181,smartrecruiters
+Sigma Software,agency_or_consultancy,SE,Malmö and Lund,Software development,85,smartrecruiters
+Signifly,agency_or_consultancy,DK,Copenhagen area,Software development,69,recruitee
+Signifly,agency_or_consultancy,DK,Copenhagen area,Software development,144,recruitee
+Soltia AB,agency_or_consultancy,SE,Luleå,Engineering managers and tech leads,321,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Fredrikstad,Architects and business systems,15,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Architects and business systems,56,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,56,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Architects and business systems,76,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Architects and business systems,76,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,76,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Architects and business systems,81,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Architects and business systems,82,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Architects and business systems,110,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Architects and business systems,112,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,Architects and business systems,172,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Architects and business systems,183,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,Architects and business systems,186,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Architects and business systems,229,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Architects and business systems,251,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Architects and business systems,251,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,"Cloud, platform and IT operations",33,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,"Cloud, platform and IT operations",54,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",123,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,"Cloud, platform and IT operations",123,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,"Cloud, platform and IT operations",123,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Kristiansand,"Cloud, platform and IT operations",140,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Trondheim,"Cloud, platform and IT operations",194,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Bergen,"Cloud, platform and IT operations",201,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Bergen,"Cloud, platform and IT operations",201,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Haugesund,"Cloud, platform and IT operations",253,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Data and AI,4,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Data and AI,4,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,Data and AI,11,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Östersund,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Östersund,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Östersund,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Data and AI,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Data and AI,27,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Tromsø,Data and AI,33,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Haugesund,Data and AI,33,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Data and AI,35,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Data and AI,85,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Data and AI,85,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Data and AI,85,smartrecruiters
+Sopra Steria,agency_or_consultancy,DK,Copenhagen area,Data and AI,133,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Bergen,Data and AI,140,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Bergen,Security,4,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Security,123,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Security,124,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Security,194,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,Software development,4,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,Software development,11,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Software development,13,smartrecruiters
+Sopra Steria,agency_or_consultancy,DK,Copenhagen area,Software development,25,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Software development,28,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Drammen,Software development,32,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Drammen,Software development,32,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Oslo area,Software development,33,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Software development,34,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Software development,35,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Malmö and Lund,Software development,35,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Bergen,Software development,68,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Software development,69,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Östersund,Software development,82,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Östersund,Software development,82,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Hamar,Software development,85,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Trondheim,Software development,92,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,Software development,98,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Software development,112,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Software development,112,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Software development,113,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Software development,132,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Kristiansand,Software development,140,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Stavanger,Software development,175,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Trondheim,Software development,175,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Haugesund,Software development,186,smartrecruiters
+Sopra Steria,agency_or_consultancy,NO,Trondheim,Software development,186,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Stockholm area,Software development,251,smartrecruiters
+Sopra Steria,agency_or_consultancy,SE,Gothenburg area,Software development,251,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Architects and business systems,36,smartrecruiters
+Tieto,agency_or_consultancy,SE NO FI,Stockholm area,Architects and business systems,67,smartrecruiters
+Tieto,agency_or_consultancy,NO,Fyllingsdalen,Architects and business systems,132,smartrecruiters
+Tieto,agency_or_consultancy,NO,Trondheim,"Cloud, platform and IT operations",1,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,"Cloud, platform and IT operations",22,smartrecruiters
+Tieto,agency_or_consultancy,NO,Oslo area,"Cloud, platform and IT operations",161,smartrecruiters
+Tieto,agency_or_consultancy,NO,Trondheim,Data and AI,1,smartrecruiters
+Tieto,agency_or_consultancy,SE,Stockholm area,Data and AI,11,smartrecruiters
+Tieto,agency_or_consultancy,SE,Stockholm area,Data and AI,12,smartrecruiters
+Tieto,agency_or_consultancy,NO,Trondheim,Data and AI,22,smartrecruiters
+Tieto,agency_or_consultancy,NO,Oslo area,Data and AI,35,smartrecruiters
+Tieto,agency_or_consultancy,NO,Oslo area,Data and AI,55,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Data and AI,67,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Data and AI,76,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Data and AI,82,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Data and AI,85,smartrecruiters
+Tieto,agency_or_consultancy,NO,Oslo area,Data and AI,195,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Data and AI,195,smartrecruiters
+Tieto,agency_or_consultancy,NO,Trondheim,Data and AI,249,smartrecruiters
+Tieto,agency_or_consultancy,SE,Kalmar,Data and AI,270,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Engineering managers and tech leads,19,smartrecruiters
+Tieto,agency_or_consultancy,NO,Oslo area,Engineering managers and tech leads,161,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Security,1,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Software development,5,smartrecruiters
+Tieto,agency_or_consultancy,SE,Stockholm area,Software development,12,smartrecruiters
+Tieto,agency_or_consultancy,SE,Stockholm area,Software development,14,smartrecruiters
+Tieto,agency_or_consultancy,FI,Jyväskylä,Software development,60,smartrecruiters
+Tieto,agency_or_consultancy,SE,Stockholm area,Software development,74,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Software development,88,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Software development,139,smartrecruiters
+Tieto,agency_or_consultancy,SE,Stockholm area,Software development,172,smartrecruiters
+Tieto,agency_or_consultancy,SE,Stockholm area,Software development,183,smartrecruiters
+Tieto,agency_or_consultancy,SE,Östersund,Software development,216,smartrecruiters
+Tieto,agency_or_consultancy,FI,Helsinki area,Software development,221,smartrecruiters
+Trekki AB,agency_or_consultancy,SE,Stockholm area,Architects and business systems,7,smartrecruiters
+Trekki AB,agency_or_consultancy,SE,Stockholm area,Software development,42,smartrecruiters
+Trekki AB,agency_or_consultancy,SE,Stockholm area,Software development,95,smartrecruiters
+Trekki AB,agency_or_consultancy,SE,Stockholm area,Test and QA,125,smartrecruiters
+Videnca,agency_or_consultancy,SE,Stockholm area,"Cloud, platform and IT operations",221,teamtailor
+Videnca,agency_or_consultancy,SE,Stockholm area,Software development,33,teamtailor
+WPP,agency_or_consultancy,DK,Copenhagen area,"Cloud, platform and IT operations",124,greenhouse
+WPP,agency_or_consultancy,DK,Copenhagen area,Data and AI,4,greenhouse
+WPP,agency_or_consultancy,DK,Copenhagen area,Data and AI,97,greenhouse
+WPP,agency_or_consultancy,DK,Copenhagen area,Data and AI,109,greenhouse
+WPP,agency_or_consultancy,DK,Copenhagen area,Data and AI,145,greenhouse
+WPP,agency_or_consultancy,DK,Copenhagen area,Software development,27,greenhouse
+WPP,agency_or_consultancy,DK,Copenhagen area,Software development,34,greenhouse

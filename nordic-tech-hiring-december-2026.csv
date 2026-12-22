@@ -14,10 +14,10 @@ country,Sweden,in_house_roles,230
 country,Sweden,agency_or_consultancy_roles,357
 country,Sweden,in_house_employers,88
 country,Sweden,agency_or_consultancy_share_pct,60.8
-country,Norway,in_house_roles,30
-country,Norway,agency_or_consultancy_roles,85
-country,Norway,in_house_employers,15
-country,Norway,agency_or_consultancy_share_pct,73.9
+country,Norway,in_house_roles,29
+country,Norway,agency_or_consultancy_roles,86
+country,Norway,in_house_employers,14
+country,Norway,agency_or_consultancy_share_pct,74.8
 country,Denmark,in_house_roles,68
 country,Denmark,agency_or_consultancy_roles,39
 country,Denmark,in_house_employers,25
@@ -26,13 +26,13 @@ country,Finland,in_house_roles,42
 country,Finland,agency_or_consultancy_roles,28
 country,Finland,in_house_employers,19
 country,Finland,agency_or_consultancy_share_pct,40.0
-total,Nordic,in_house_roles,358
-total,Nordic,agency_or_consultancy_roles,500
-total,Nordic,agency_or_consultancy_share_pct,58.3
-total,Nordic,in_house_employers,139
+total,Nordic,in_house_roles,357
+total,Nordic,agency_or_consultancy_roles,501
+total,Nordic,agency_or_consultancy_share_pct,58.4
+total,Nordic,in_house_employers,138
 seniority,"title says senior, staff, principal, lead, head or manager",in_house_roles,195
 seniority,"title says junior, graduate or entry-level",in_house_roles,3
-total,"Nordic, five largest agencies and consultancies left out",agency_or_consultancy_share_pct,41.9
+total,"Nordic, five largest agencies and consultancies left out",agency_or_consultancy_share_pct,42.0
 employer,Truecaller,in_house_roles,15
 employer,Truecaller,published_last_30_days,3
 employer,Truecaller,published_over_90_days_ago,11
@@ -327,9 +327,6 @@ employer,Cimcorp,published_over_90_days_ago,0
 employer,Clear Street,in_house_roles,1
 employer,Clear Street,published_last_30_days,0
 employer,Clear Street,published_over_90_days_ago,1
-employer,Delartech,in_house_roles,1
-employer,Delartech,published_last_30_days,0
-employer,Delartech,published_over_90_days_ago,1
 employer,Dittmar & Indrenius,in_house_roles,1
 employer,Dittmar & Indrenius,published_last_30_days,1
 employer,Dittmar & Indrenius,published_over_90_days_ago,0
@@ -468,12 +465,12 @@ place,Malmö and Lund,in_house_employers,8
 place,Gothenburg area,in_house_roles,18
 place,Gothenburg area,agency_or_consultancy_roles,46
 place,Gothenburg area,in_house_employers,9
-place,Oslo area,in_house_roles,18
-place,Oslo area,agency_or_consultancy_roles,43
-place,Oslo area,in_house_employers,9
 place,Aarhus,in_house_roles,18
 place,Aarhus,agency_or_consultancy_roles,4
 place,Aarhus,in_house_employers,8
+place,Oslo area,in_house_roles,17
+place,Oslo area,agency_or_consultancy_roles,44
+place,Oslo area,in_house_employers,8
 place,Uppsala,in_house_roles,6
 place,Uppsala,agency_or_consultancy_roles,4
 place,Uppsala,in_house_employers,4
@@ -552,9 +549,9 @@ role_type,Software development,in_house_employers,76
 role_type,Data and AI,in_house_roles,70
 role_type,Data and AI,agency_or_consultancy_roles,107
 role_type,Data and AI,in_house_employers,45
-role_type,"Cloud, platform and IT operations",in_house_roles,55
-role_type,"Cloud, platform and IT operations",agency_or_consultancy_roles,73
-role_type,"Cloud, platform and IT operations",in_house_employers,46
+role_type,"Cloud, platform and IT operations",in_house_roles,54
+role_type,"Cloud, platform and IT operations",agency_or_consultancy_roles,74
+role_type,"Cloud, platform and IT operations",in_house_employers,45
 role_type,Engineering managers and tech leads,in_house_roles,34
 role_type,Engineering managers and tech leads,agency_or_consultancy_roles,11
 role_type,Engineering managers and tech leads,in_house_employers,25
@@ -570,15 +567,15 @@ role_type,Architects and business systems,in_house_employers,9
 role_type,Test and QA,in_house_roles,5
 role_type,Test and QA,agency_or_consultancy_roles,14
 role_type,Test and QA,in_house_employers,5
-ad_age,median days since published,in_house_roles,47
+ad_age,median days since published,in_house_roles,46.5
 ad_age,0-7 days,in_house_roles,42
 ad_age,8-30 days,in_house_roles,92
 ad_age,31-90 days,in_house_roles,114
-ad_age,91-180 days,in_house_roles,69
+ad_age,91-180 days,in_house_roles,68
 ad_age,181-365 days,in_house_roles,40
-ad_age,median days since published,agency_or_consultancy_roles,63.0
+ad_age,median days since published,agency_or_consultancy_roles,63
 ad_age,0-7 days,agency_or_consultancy_roles,67
 ad_age,8-30 days,agency_or_consultancy_roles,101
 ad_age,31-90 days,agency_or_consultancy_roles,141
-ad_age,91-180 days,agency_or_consultancy_roles,99
+ad_age,91-180 days,agency_or_consultancy_roles,100
 ad_age,181-365 days,agency_or_consultancy_roles,92
