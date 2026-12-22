@@ -1,10 +1,28 @@
 # Hur många tech-jobb finns inte på Platsbanken? (22 december 2026)
 
+*In English: 150 of 199 open tech roles read on 76 employers' own career pages in Sweden were not found on Platsbanken (75%, 70–76% with the hand-check error range). Not all of Sweden; consultancies and recruiters are excluded; one snapshot. LinkedIn was not checked.*
+
 **150 av 199** öppna tech-jobb på 76 arbetsgivares egna karriärsidor i Sverige hittades inte på Platsbanken (75 %, 70–76 % med handkontrollens felmarginal).
-Studien: https://hiring.marginnotes.me/reports/platsbanken-tech-2026/ · In English: https://hiring.marginnotes.me/reports/platsbanken-tech-2026/en/
+**Hela studien:** [tech-jobb som inte finns på Platsbanken](https://hiring.marginnotes.me/reports/platsbanken-tech-2026/?ref=gh-se-platsbanken)
 
 Urvalet är arbetsgivare vars rekryteringssystem vi läser, inte hela Sverige. Konsult- och rekryteringsbolag ingår inte.
 "Hittades inte" betyder inte att jobbet är hemligt eller att något är fel.
+
+## Per grupp
+
+| Grupp | Hittades inte på Platsbanken | Andel |
+|---|--:|--:|
+| Systemutveckling | 70 av 85 | 82% |
+| Data och AI | 36 av 46 | 78% |
+| Moln och drift | 15 av 24 | 63% |
+| Säkerhet, IT, inbyggda system | 29 av 44 | 66% |
+| Stockholm | 85 av 110 | 77% |
+| Övriga orter och distans | 65 av 89 | 73% |
+| Publicerade 0–30 dagar tidigare | 58 av 88 | 66% |
+| Publicerade 31–90 dagar tidigare | 50 av 65 | 77% |
+| Publicerade över 90 dagar tidigare | 42 av 46 | 91% |
+
+Grupper med färre än 25 jobb är små. Skillnaderna ska läsas försiktigt: några få arbetsgivare kan påverka en grupp mycket. Hos 53 av 76 arbetsgivare hittade vi inget av tech-jobben på Platsbanken, hos 13 fanns alla. Platsbankens annonser tas bort när ansökningstiden går ut, så gamla tjänster kan ha funnits där tidigare.
 
 ## Files
 - `platsbanken-tech-sverige-2026-12-22.csv`: one row per role (employer, title, city, published, type, on Platsbanken or not, matching ad, read by hand or not).
