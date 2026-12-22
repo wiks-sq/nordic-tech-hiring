@@ -1,0 +1,584 @@
+section,item,metric,value
+funnel,all_ads,count,10932
+funnel,boards,count,1076
+funnel,title_match,count,1288
+funnel,dropped_title,count,111
+funnel,dropped_test,count,29
+funnel,dropped_mass,count,48
+funnel,dropped_same_text,count,15
+funnel,dropped_old,count,159
+funnel,tech_ads,count,926
+funnel,dropped_repeat,count,68
+funnel,tech_roles,count,858
+country,Sweden,in_house_roles,230
+country,Sweden,agency_or_consultancy_roles,357
+country,Sweden,in_house_employers,88
+country,Sweden,agency_or_consultancy_share_pct,60.8
+country,Norway,in_house_roles,30
+country,Norway,agency_or_consultancy_roles,85
+country,Norway,in_house_employers,15
+country,Norway,agency_or_consultancy_share_pct,73.9
+country,Denmark,in_house_roles,68
+country,Denmark,agency_or_consultancy_roles,39
+country,Denmark,in_house_employers,25
+country,Denmark,agency_or_consultancy_share_pct,36.4
+country,Finland,in_house_roles,42
+country,Finland,agency_or_consultancy_roles,28
+country,Finland,in_house_employers,19
+country,Finland,agency_or_consultancy_share_pct,40.0
+total,Nordic,in_house_roles,358
+total,Nordic,agency_or_consultancy_roles,500
+total,Nordic,agency_or_consultancy_share_pct,58.3
+total,Nordic,in_house_employers,139
+seniority,"title says senior, staff, principal, lead, head or manager",in_house_roles,195
+seniority,"title says junior, graduate or entry-level",in_house_roles,3
+total,"Nordic, five largest agencies and consultancies left out",agency_or_consultancy_share_pct,41.9
+employer,Truecaller,in_house_roles,15
+employer,Truecaller,published_last_30_days,3
+employer,Truecaller,published_over_90_days_ago,11
+employer,Bankdata,in_house_roles,14
+employer,Bankdata,published_last_30_days,9
+employer,Bankdata,published_over_90_days_ago,2
+employer,Veo,in_house_roles,12
+employer,Veo,published_last_30_days,2
+employer,Veo,published_over_90_days_ago,7
+employer,H&M Group,in_house_roles,11
+employer,H&M Group,published_last_30_days,10
+employer,H&M Group,published_over_90_days_ago,0
+employer,Neo4j,in_house_roles,11
+employer,Neo4j,published_last_30_days,1
+employer,Neo4j,published_over_90_days_ago,7
+employer,Vattenfall,in_house_roles,10
+employer,Vattenfall,published_last_30_days,8
+employer,Vattenfall,published_over_90_days_ago,1
+employer,Epidemic Sound,in_house_roles,8
+employer,Epidemic Sound,published_last_30_days,3
+employer,Epidemic Sound,published_over_90_days_ago,1
+employer,Mozilla,in_house_roles,8
+employer,Mozilla,published_last_30_days,3
+employer,Mozilla,published_over_90_days_ago,0
+employer,Cognite,in_house_roles,7
+employer,Cognite,published_last_30_days,3
+employer,Cognite,published_over_90_days_ago,0
+employer,Etraveli Group,in_house_roles,7
+employer,Etraveli Group,published_last_30_days,2
+employer,Etraveli Group,published_over_90_days_ago,1
+employer,Trackman,in_house_roles,7
+employer,Trackman,published_last_30_days,3
+employer,Trackman,published_over_90_days_ago,2
+employer,Elastic,in_house_roles,6
+employer,Elastic,published_last_30_days,1
+employer,Elastic,published_over_90_days_ago,0
+employer,Filed,in_house_roles,6
+employer,Filed,published_last_30_days,0
+employer,Filed,published_over_90_days_ago,6
+employer,Smartly,in_house_roles,6
+employer,Smartly,published_last_30_days,1
+employer,Smartly,published_over_90_days_ago,4
+employer,Ubiquiti,in_house_roles,6
+employer,Ubiquiti,published_last_30_days,0
+employer,Ubiquiti,published_over_90_days_ago,6
+employer,Anyfin,in_house_roles,5
+employer,Anyfin,published_last_30_days,1
+employer,Anyfin,published_over_90_days_ago,1
+employer,BankID,in_house_roles,5
+employer,BankID,published_last_30_days,0
+employer,BankID,published_over_90_days_ago,0
+employer,Recorded Future,in_house_roles,5
+employer,Recorded Future,published_last_30_days,3
+employer,Recorded Future,published_over_90_days_ago,2
+employer,Wolt,in_house_roles,5
+employer,Wolt,published_last_30_days,1
+employer,Wolt,published_over_90_days_ago,1
+employer,Advenica,in_house_roles,4
+employer,Advenica,published_last_30_days,1
+employer,Advenica,published_over_90_days_ago,1
+employer,Ascom,in_house_roles,4
+employer,Ascom,published_last_30_days,2
+employer,Ascom,published_over_90_days_ago,0
+employer,Betsson,in_house_roles,4
+employer,Betsson,published_last_30_days,2
+employer,Betsson,published_over_90_days_ago,2
+employer,Evolution,in_house_roles,4
+employer,Evolution,published_last_30_days,0
+employer,Evolution,published_over_90_days_ago,3
+employer,Swish,in_house_roles,4
+employer,Swish,published_last_30_days,3
+employer,Swish,published_over_90_days_ago,1
+employer,Yubico,in_house_roles,4
+employer,Yubico,published_last_30_days,0
+employer,Yubico,published_over_90_days_ago,4
+employer,Avanza,in_house_roles,3
+employer,Avanza,published_last_30_days,2
+employer,Avanza,published_over_90_days_ago,1
+employer,BEUMER Group,in_house_roles,3
+employer,BEUMER Group,published_last_30_days,3
+employer,BEUMER Group,published_over_90_days_ago,0
+employer,Bitrefill,in_house_roles,3
+employer,Bitrefill,published_last_30_days,2
+employer,Bitrefill,published_over_90_days_ago,0
+employer,Bosch Group,in_house_roles,3
+employer,Bosch Group,published_last_30_days,0
+employer,Bosch Group,published_over_90_days_ago,1
+employer,Cambio,in_house_roles,3
+employer,Cambio,published_last_30_days,1
+employer,Cambio,published_over_90_days_ago,0
+employer,Centiro,in_house_roles,3
+employer,Centiro,published_last_30_days,1
+employer,Centiro,published_over_90_days_ago,0
+employer,Clavister,in_house_roles,3
+employer,Clavister,published_last_30_days,2
+employer,Clavister,published_over_90_days_ago,0
+employer,DBT,in_house_roles,3
+employer,DBT,published_last_30_days,0
+employer,DBT,published_over_90_days_ago,0
+employer,E2E Group (Enklare),in_house_roles,3
+employer,E2E Group (Enklare),published_last_30_days,0
+employer,E2E Group (Enklare),published_over_90_days_ago,1
+employer,Fairlo,in_house_roles,3
+employer,Fairlo,published_last_30_days,0
+employer,Fairlo,published_over_90_days_ago,0
+employer,Grafana Labs,in_house_roles,3
+employer,Grafana Labs,published_last_30_days,2
+employer,Grafana Labs,published_over_90_days_ago,1
+employer,IMC,in_house_roles,3
+employer,IMC,published_last_30_days,0
+employer,IMC,published_over_90_days_ago,2
+employer,Inter IKEA Group,in_house_roles,3
+employer,Inter IKEA Group,published_last_30_days,3
+employer,Inter IKEA Group,published_over_90_days_ago,0
+employer,JYSK,in_house_roles,3
+employer,JYSK,published_last_30_days,2
+employer,JYSK,published_over_90_days_ago,0
+employer,Nordhealth,in_house_roles,3
+employer,Nordhealth,published_last_30_days,1
+employer,Nordhealth,published_over_90_days_ago,0
+employer,Oura,in_house_roles,3
+employer,Oura,published_last_30_days,1
+employer,Oura,published_over_90_days_ago,0
+employer,Spektr,in_house_roles,3
+employer,Spektr,published_last_30_days,0
+employer,Spektr,published_over_90_days_ago,0
+employer,Statkraft,in_house_roles,3
+employer,Statkraft,published_last_30_days,3
+employer,Statkraft,published_over_90_days_ago,0
+employer,4C Strategies,in_house_roles,2
+employer,4C Strategies,published_last_30_days,0
+employer,4C Strategies,published_over_90_days_ago,1
+employer,Alif Semiconductor,in_house_roles,2
+employer,Alif Semiconductor,published_last_30_days,0
+employer,Alif Semiconductor,published_over_90_days_ago,2
+employer,Bannerflow,in_house_roles,2
+employer,Bannerflow,published_last_30_days,1
+employer,Bannerflow,published_over_90_days_ago,1
+employer,BookBeat,in_house_roles,2
+employer,BookBeat,published_last_30_days,2
+employer,BookBeat,published_over_90_days_ago,0
+employer,Boozt,in_house_roles,2
+employer,Boozt,published_last_30_days,0
+employer,Boozt,published_over_90_days_ago,0
+employer,Caspeco,in_house_roles,2
+employer,Caspeco,published_last_30_days,2
+employer,Caspeco,published_over_90_days_ago,0
+employer,CDON Group,in_house_roles,2
+employer,CDON Group,published_last_30_days,0
+employer,CDON Group,published_over_90_days_ago,1
+employer,Chainalysis,in_house_roles,2
+employer,Chainalysis,published_last_30_days,0
+employer,Chainalysis,published_over_90_days_ago,2
+employer,Charge Amps,in_house_roles,2
+employer,Charge Amps,published_last_30_days,1
+employer,Charge Amps,published_over_90_days_ago,0
+employer,Corti,in_house_roles,2
+employer,Corti,published_last_30_days,1
+employer,Corti,published_over_90_days_ago,0
+employer,Cota Robotics,in_house_roles,2
+employer,Cota Robotics,published_last_30_days,0
+employer,Cota Robotics,published_over_90_days_ago,0
+employer,Danske Spil,in_house_roles,2
+employer,Danske Spil,published_last_30_days,2
+employer,Danske Spil,published_over_90_days_ago,0
+employer,DHIS2,in_house_roles,2
+employer,DHIS2,published_last_30_days,2
+employer,DHIS2,published_over_90_days_ago,0
+employer,Doktor.se,in_house_roles,2
+employer,Doktor.se,published_last_30_days,2
+employer,Doktor.se,published_over_90_days_ago,0
+employer,Embark Studios,in_house_roles,2
+employer,Embark Studios,published_last_30_days,1
+employer,Embark Studios,published_over_90_days_ago,1
+employer,Enode,in_house_roles,2
+employer,Enode,published_last_30_days,0
+employer,Enode,published_over_90_days_ago,2
+employer,Epiminds,in_house_roles,2
+employer,Epiminds,published_last_30_days,0
+employer,Epiminds,published_over_90_days_ago,2
+employer,EQT,in_house_roles,2
+employer,EQT,published_last_30_days,1
+employer,EQT,published_over_90_days_ago,1
+employer,Evidensia Djursjukvård,in_house_roles,2
+employer,Evidensia Djursjukvård,published_last_30_days,2
+employer,Evidensia Djursjukvård,published_over_90_days_ago,0
+employer,Inpay,in_house_roles,2
+employer,Inpay,published_last_30_days,1
+employer,Inpay,published_over_90_days_ago,0
+employer,Keyfactor,in_house_roles,2
+employer,Keyfactor,published_last_30_days,0
+employer,Keyfactor,published_over_90_days_ago,1
+employer,Pacera,in_house_roles,2
+employer,Pacera,published_last_30_days,0
+employer,Pacera,published_over_90_days_ago,2
+employer,Rebtel,in_house_roles,2
+employer,Rebtel,published_last_30_days,1
+employer,Rebtel,published_over_90_days_ago,0
+employer,RELEX Solutions,in_house_roles,2
+employer,RELEX Solutions,published_last_30_days,0
+employer,RELEX Solutions,published_over_90_days_ago,2
+employer,Scandit,in_house_roles,2
+employer,Scandit,published_last_30_days,1
+employer,Scandit,published_over_90_days_ago,1
+employer,Sportradar,in_house_roles,2
+employer,Sportradar,published_last_30_days,2
+employer,Sportradar,published_over_90_days_ago,0
+employer,Stark,in_house_roles,2
+employer,Stark,published_last_30_days,1
+employer,Stark,published_over_90_days_ago,0
+employer,Tether,in_house_roles,2
+employer,Tether,published_last_30_days,0
+employer,Tether,published_over_90_days_ago,0
+employer,Ubisoft,in_house_roles,2
+employer,Ubisoft,published_last_30_days,1
+employer,Ubisoft,published_over_90_days_ago,0
+employer,Zeta Global,in_house_roles,2
+employer,Zeta Global,published_last_30_days,1
+employer,Zeta Global,published_over_90_days_ago,0
+employer,120ft Factory,in_house_roles,1
+employer,120ft Factory,published_last_30_days,0
+employer,120ft Factory,published_over_90_days_ago,0
+employer,3Shape,in_house_roles,1
+employer,3Shape,published_last_30_days,1
+employer,3Shape,published_over_90_days_ago,0
+employer,Aarke,in_house_roles,1
+employer,Aarke,published_last_30_days,1
+employer,Aarke,published_over_90_days_ago,0
+employer,Aimo,in_house_roles,1
+employer,Aimo,published_last_30_days,0
+employer,Aimo,published_over_90_days_ago,0
+employer,Alfa eCare,in_house_roles,1
+employer,Alfa eCare,published_last_30_days,1
+employer,Alfa eCare,published_over_90_days_ago,0
+employer,Alight,in_house_roles,1
+employer,Alight,published_last_30_days,0
+employer,Alight,published_over_90_days_ago,0
+employer,AlphaSense,in_house_roles,1
+employer,AlphaSense,published_last_30_days,0
+employer,AlphaSense,published_over_90_days_ago,1
+employer,Ambea,in_house_roles,1
+employer,Ambea,published_last_30_days,0
+employer,Ambea,published_over_90_days_ago,0
+employer,Antaros Medical,in_house_roles,1
+employer,Antaros Medical,published_last_30_days,1
+employer,Antaros Medical,published_over_90_days_ago,0
+employer,AnywhereNow,in_house_roles,1
+employer,AnywhereNow,published_last_30_days,0
+employer,AnywhereNow,published_over_90_days_ago,0
+employer,Apotea,in_house_roles,1
+employer,Apotea,published_last_30_days,1
+employer,Apotea,published_over_90_days_ago,0
+employer,Arcesium,in_house_roles,1
+employer,Arcesium,published_last_30_days,0
+employer,Arcesium,published_over_90_days_ago,1
+employer,Attendo Sverige,in_house_roles,1
+employer,Attendo Sverige,published_last_30_days,0
+employer,Attendo Sverige,published_over_90_days_ago,0
+employer,Autoproff,in_house_roles,1
+employer,Autoproff,published_last_30_days,0
+employer,Autoproff,published_over_90_days_ago,1
+employer,AVEVA,in_house_roles,1
+employer,AVEVA,published_last_30_days,0
+employer,AVEVA,published_over_90_days_ago,0
+employer,Bambuser,in_house_roles,1
+employer,Bambuser,published_last_30_days,1
+employer,Bambuser,published_over_90_days_ago,0
+employer,Bankgirot,in_house_roles,1
+employer,Bankgirot,published_last_30_days,0
+employer,Bankgirot,published_over_90_days_ago,1
+employer,Bertelsmann,in_house_roles,1
+employer,Bertelsmann,published_last_30_days,1
+employer,Bertelsmann,published_over_90_days_ago,0
+employer,Biotage,in_house_roles,1
+employer,Biotage,published_last_30_days,0
+employer,Biotage,published_over_90_days_ago,0
+employer,Bokio,in_house_roles,1
+employer,Bokio,published_last_30_days,0
+employer,Bokio,published_over_90_days_ago,1
+employer,Bruks,in_house_roles,1
+employer,Bruks,published_last_30_days,1
+employer,Bruks,published_over_90_days_ago,0
+employer,Canonical,in_house_roles,1
+employer,Canonical,published_last_30_days,0
+employer,Canonical,published_over_90_days_ago,1
+employer,Cerve,in_house_roles,1
+employer,Cerve,published_last_30_days,0
+employer,Cerve,published_over_90_days_ago,1
+employer,Cimcorp,in_house_roles,1
+employer,Cimcorp,published_last_30_days,1
+employer,Cimcorp,published_over_90_days_ago,0
+employer,Clear Street,in_house_roles,1
+employer,Clear Street,published_last_30_days,0
+employer,Clear Street,published_over_90_days_ago,1
+employer,Delartech,in_house_roles,1
+employer,Delartech,published_last_30_days,0
+employer,Delartech,published_over_90_days_ago,1
+employer,Dittmar & Indrenius,in_house_roles,1
+employer,Dittmar & Indrenius,published_last_30_days,1
+employer,Dittmar & Indrenius,published_over_90_days_ago,0
+employer,DNV Imatis,in_house_roles,1
+employer,DNV Imatis,published_last_30_days,0
+employer,DNV Imatis,published_over_90_days_ago,0
+employer,Done,in_house_roles,1
+employer,Done,published_last_30_days,0
+employer,Done,published_over_90_days_ago,0
+employer,Easee,in_house_roles,1
+employer,Easee,published_last_30_days,0
+employer,Easee,published_over_90_days_ago,1
+employer,Edukatus Alliance,in_house_roles,1
+employer,Edukatus Alliance,published_last_30_days,1
+employer,Edukatus Alliance,published_over_90_days_ago,0
+employer,Endra,in_house_roles,1
+employer,Endra,published_last_30_days,1
+employer,Endra,published_over_90_days_ago,0
+employer,Enfuce,in_house_roles,1
+employer,Enfuce,published_last_30_days,0
+employer,Enfuce,published_over_90_days_ago,0
+employer,Euro Accident Sverige,in_house_roles,1
+employer,Euro Accident Sverige,published_last_30_days,0
+employer,Euro Accident Sverige,published_over_90_days_ago,1
+employer,Everfield,in_house_roles,1
+employer,Everfield,published_last_30_days,1
+employer,Everfield,published_over_90_days_ago,0
+employer,Everone,in_house_roles,1
+employer,Everone,published_last_30_days,1
+employer,Everone,published_over_90_days_ago,0
+employer,evroc,in_house_roles,1
+employer,evroc,published_last_30_days,0
+employer,evroc,published_over_90_days_ago,0
+employer,Fair Group,in_house_roles,1
+employer,Fair Group,published_last_30_days,0
+employer,Fair Group,published_over_90_days_ago,0
+employer,Fastighets AB Balder,in_house_roles,1
+employer,Fastighets AB Balder,published_last_30_days,0
+employer,Fastighets AB Balder,published_over_90_days_ago,1
+employer,Fenix Outdoor,in_house_roles,1
+employer,Fenix Outdoor,published_last_30_days,1
+employer,Fenix Outdoor,published_over_90_days_ago,0
+employer,Flightradar24,in_house_roles,1
+employer,Flightradar24,published_last_30_days,0
+employer,Flightradar24,published_over_90_days_ago,1
+employer,Formpipe,in_house_roles,1
+employer,Formpipe,published_last_30_days,1
+employer,Formpipe,published_over_90_days_ago,0
+employer,Forza Football,in_house_roles,1
+employer,Forza Football,published_last_30_days,0
+employer,Forza Football,published_over_90_days_ago,1
+employer,Freda,in_house_roles,1
+employer,Freda,published_last_30_days,0
+employer,Freda,published_over_90_days_ago,1
+employer,Fremtind,in_house_roles,1
+employer,Fremtind,published_last_30_days,0
+employer,Fremtind,published_over_90_days_ago,0
+employer,Gapwaves,in_house_roles,1
+employer,Gapwaves,published_last_30_days,1
+employer,Gapwaves,published_over_90_days_ago,0
+employer,Gelato,in_house_roles,1
+employer,Gelato,published_last_30_days,0
+employer,Gelato,published_over_90_days_ago,0
+employer,Heimstaden,in_house_roles,1
+employer,Heimstaden,published_last_30_days,1
+employer,Heimstaden,published_over_90_days_ago,0
+employer,HYPE Innovation,in_house_roles,1
+employer,HYPE Innovation,published_last_30_days,0
+employer,HYPE Innovation,published_over_90_days_ago,0
+employer,Konecranes,in_house_roles,1
+employer,Konecranes,published_last_30_days,0
+employer,Konecranes,published_over_90_days_ago,0
+employer,Magnet Forensics,in_house_roles,1
+employer,Magnet Forensics,published_last_30_days,0
+employer,Magnet Forensics,published_over_90_days_ago,1
+employer,Mediplast,in_house_roles,1
+employer,Mediplast,published_last_30_days,0
+employer,Mediplast,published_over_90_days_ago,1
+employer,Mentimeter,in_house_roles,1
+employer,Mentimeter,published_last_30_days,0
+employer,Mentimeter,published_over_90_days_ago,0
+employer,Otter,in_house_roles,1
+employer,Otter,published_last_30_days,0
+employer,Otter,published_over_90_days_ago,1
+employer,Qube Research & Technologies,in_house_roles,1
+employer,Qube Research & Technologies,published_last_30_days,0
+employer,Qube Research & Technologies,published_over_90_days_ago,1
+employer,Roku,in_house_roles,1
+employer,Roku,published_last_30_days,1
+employer,Roku,published_over_90_days_ago,0
+employer,Simula,in_house_roles,1
+employer,Simula,published_last_30_days,1
+employer,Simula,published_over_90_days_ago,0
+employer,Sobi,in_house_roles,1
+employer,Sobi,published_last_30_days,0
+employer,Sobi,published_over_90_days_ago,0
+employer,Supermetrics,in_house_roles,1
+employer,Supermetrics,published_last_30_days,0
+employer,Supermetrics,published_over_90_days_ago,0
+employer,Sveriges a-kassor,in_house_roles,1
+employer,Sveriges a-kassor,published_last_30_days,1
+employer,Sveriges a-kassor,published_over_90_days_ago,0
+employer,Teamtailor,in_house_roles,1
+employer,Teamtailor,published_last_30_days,0
+employer,Teamtailor,published_over_90_days_ago,0
+employer,Tenable,in_house_roles,1
+employer,Tenable,published_last_30_days,1
+employer,Tenable,published_over_90_days_ago,0
+employer,Tier1asset,in_house_roles,1
+employer,Tier1asset,published_last_30_days,1
+employer,Tier1asset,published_over_90_days_ago,0
+employer,Tomra,in_house_roles,1
+employer,Tomra,published_last_30_days,1
+employer,Tomra,published_over_90_days_ago,0
+employer,TransPerfect,in_house_roles,1
+employer,TransPerfect,published_last_30_days,0
+employer,TransPerfect,published_over_90_days_ago,1
+employer,Upright Project,in_house_roles,1
+employer,Upright Project,published_last_30_days,0
+employer,Upright Project,published_over_90_days_ago,1
+place,Stockholm area,in_house_roles,137
+place,Stockholm area,agency_or_consultancy_roles,203
+place,Stockholm area,in_house_employers,56
+place,Remote or no city given,in_house_roles,36
+place,Remote or no city given,agency_or_consultancy_roles,1
+place,Remote or no city given,in_house_employers,11
+place,Copenhagen area,in_house_roles,33
+place,Copenhagen area,agency_or_consultancy_roles,27
+place,Copenhagen area,in_house_employers,10
+place,Helsinki area,in_house_roles,26
+place,Helsinki area,agency_or_consultancy_roles,21
+place,Helsinki area,in_house_employers,12
+place,Malmö and Lund,in_house_roles,24
+place,Malmö and Lund,agency_or_consultancy_roles,26
+place,Malmö and Lund,in_house_employers,8
+place,Gothenburg area,in_house_roles,18
+place,Gothenburg area,agency_or_consultancy_roles,46
+place,Gothenburg area,in_house_employers,9
+place,Oslo area,in_house_roles,18
+place,Oslo area,agency_or_consultancy_roles,43
+place,Oslo area,in_house_employers,9
+place,Aarhus,in_house_roles,18
+place,Aarhus,agency_or_consultancy_roles,4
+place,Aarhus,in_house_employers,8
+place,Uppsala,in_house_roles,6
+place,Uppsala,agency_or_consultancy_roles,4
+place,Uppsala,in_house_employers,4
+place,Fredericia,in_house_roles,5
+place,Fredericia,agency_or_consultancy_roles,0
+place,Fredericia,in_house_employers,1
+place,Silkeborg,in_house_roles,5
+place,Silkeborg,agency_or_consultancy_roles,2
+place,Silkeborg,in_house_employers,1
+place,Linköping,in_house_roles,4
+place,Linköping,agency_or_consultancy_roles,25
+place,Linköping,in_house_employers,2
+place,Tranås,in_house_roles,3
+place,Tranås,agency_or_consultancy_roles,0
+place,Tranås,in_house_employers,1
+place,Borås,in_house_roles,3
+place,Borås,agency_or_consultancy_roles,0
+place,Borås,in_house_employers,1
+place,Umeå,in_house_roles,2
+place,Umeå,agency_or_consultancy_roles,0
+place,Umeå,in_house_employers,2
+place,Trondheim,in_house_roles,2
+place,Trondheim,agency_or_consultancy_roles,10
+place,Trondheim,in_house_employers,1
+place,Oulu,in_house_roles,2
+place,Oulu,agency_or_consultancy_roles,0
+place,Oulu,in_house_employers,1
+place,Tampere,in_house_roles,2
+place,Tampere,agency_or_consultancy_roles,0
+place,Tampere,in_house_employers,1
+place,Varberg,in_house_roles,1
+place,Varberg,agency_or_consultancy_roles,0
+place,Varberg,in_house_employers,1
+place,Helsingborg,in_house_roles,1
+place,Helsingborg,agency_or_consultancy_roles,2
+place,Helsingborg,in_house_employers,1
+place,Arbrå,in_house_roles,1
+place,Arbrå,agency_or_consultancy_roles,0
+place,Arbrå,in_house_employers,1
+place,Örnsköldsvik,in_house_roles,1
+place,Örnsköldsvik,agency_or_consultancy_roles,0
+place,Örnsköldsvik,in_house_employers,1
+place,Själevad,in_house_roles,1
+place,Själevad,agency_or_consultancy_roles,0
+place,Själevad,in_house_employers,1
+place,Älmhult,in_house_roles,1
+place,Älmhult,agency_or_consultancy_roles,0
+place,Älmhult,in_house_employers,1
+place,Nyköping,in_house_roles,1
+place,Nyköping,agency_or_consultancy_roles,0
+place,Nyköping,in_house_employers,1
+place,Porsgrunn,in_house_roles,1
+place,Porsgrunn,agency_or_consultancy_roles,0
+place,Porsgrunn,in_house_employers,1
+place,Stavanger,in_house_roles,1
+place,Stavanger,agency_or_consultancy_roles,10
+place,Stavanger,in_house_employers,1
+place,Vejle,in_house_roles,1
+place,Vejle,agency_or_consultancy_roles,0
+place,Vejle,in_house_employers,1
+place,Randers,in_house_roles,1
+place,Randers,agency_or_consultancy_roles,0
+place,Randers,in_house_employers,1
+place,Svenstrup,in_house_roles,1
+place,Svenstrup,agency_or_consultancy_roles,0
+place,Svenstrup,in_house_employers,1
+place,Ulvila,in_house_roles,1
+place,Ulvila,agency_or_consultancy_roles,0
+place,Ulvila,in_house_employers,1
+place,Hyvinkää,in_house_roles,1
+place,Hyvinkää,agency_or_consultancy_roles,0
+place,Hyvinkää,in_house_employers,1
+role_type,Software development,in_house_roles,141
+role_type,Software development,agency_or_consultancy_roles,142
+role_type,Software development,in_house_employers,76
+role_type,Data and AI,in_house_roles,70
+role_type,Data and AI,agency_or_consultancy_roles,107
+role_type,Data and AI,in_house_employers,45
+role_type,"Cloud, platform and IT operations",in_house_roles,55
+role_type,"Cloud, platform and IT operations",agency_or_consultancy_roles,73
+role_type,"Cloud, platform and IT operations",in_house_employers,46
+role_type,Engineering managers and tech leads,in_house_roles,34
+role_type,Engineering managers and tech leads,agency_or_consultancy_roles,11
+role_type,Engineering managers and tech leads,in_house_employers,25
+role_type,Security,in_house_roles,24
+role_type,Security,agency_or_consultancy_roles,40
+role_type,Security,in_house_employers,18
+role_type,Embedded and hardware,in_house_roles,17
+role_type,Embedded and hardware,agency_or_consultancy_roles,45
+role_type,Embedded and hardware,in_house_employers,14
+role_type,Architects and business systems,in_house_roles,12
+role_type,Architects and business systems,agency_or_consultancy_roles,68
+role_type,Architects and business systems,in_house_employers,9
+role_type,Test and QA,in_house_roles,5
+role_type,Test and QA,agency_or_consultancy_roles,14
+role_type,Test and QA,in_house_employers,5
+ad_age,median days since published,in_house_roles,47
+ad_age,0-7 days,in_house_roles,42
+ad_age,8-30 days,in_house_roles,92
+ad_age,31-90 days,in_house_roles,114
+ad_age,91-180 days,in_house_roles,69
+ad_age,181-365 days,in_house_roles,40
+ad_age,median days since published,agency_or_consultancy_roles,63.0
+ad_age,0-7 days,agency_or_consultancy_roles,67
+ad_age,8-30 days,agency_or_consultancy_roles,101
+ad_age,31-90 days,agency_or_consultancy_roles,141
+ad_age,91-180 days,agency_or_consultancy_roles,99
+ad_age,181-365 days,agency_or_consultancy_roles,92
