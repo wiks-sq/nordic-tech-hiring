@@ -9,7 +9,7 @@ A new list every week: tech roles that employers published on their own job boar
 
 *In English: short Swedish pages on IT staffing firms, the longest-open IT jobs and tech roles missing from Platsbanken.*
 
-**Not on Platsbanken:** for 156 of the 204 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 25 December. We do not check LinkedIn.
+**Not on Platsbanken:** for 156 of the 204 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 26 December. We do not check LinkedIn.
 
 ## Week of 14–20 December 2026
 
