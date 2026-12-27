@@ -9,7 +9,7 @@ A new list every week: tech roles that employers published on their own job boar
 
 *In English: short Swedish pages on IT staffing firms, the longest-open IT jobs and tech roles missing from Platsbanken.*
 
-**Not on Platsbanken:** for 156 of the 204 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 26 December. We do not check LinkedIn.
+**Not on Platsbanken:** for 157 of the 204 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 27 December. We do not check LinkedIn.
 
 ## Week of 14–20 December 2026
 
@@ -19,7 +19,7 @@ A new list every week: tech roles that employers published on their own job boar
 |---|---|---|---|
 | Ascom | [Technical Solution Architect](https://career.ascom.com/jobs/8910636-technical-solution-architect) | Göteborg | Sweden |
 | Avanza | [Security Engineer](https://career.avanza.se/jobs/8913041-security-engineer) | Stockholm | Sweden |
-| CSC – IT Center for Science | [Senior System Specialist](https://cscfi.recruitee.com/o/senior-system-specialist-1) | Espoo | Finland |
+| CSC – IT Center for Science | ~~Senior System Specialist~~ (no longer open) | Espoo | Finland |
 | Fenix Outdoor | [Infrastructure Specialist - Cloud Platform](https://career.fenixoutdoor.se/jobs/8911378-infrastructure-specialist-cloud-platform) | Själevad | Sweden |
 | Gapwaves | [Embedded Systems and Electronic Design Engineer](https://career.gapwaves.com/jobs/8911169-embedded-systems-and-electronic-design-engineer) | Göteborg | Sweden |
 | H&M Group | [Senior iOS Software Engineer](https://jobs.smartrecruiters.com/HMGroup/744000167812789) | Stockholm | Sweden |
