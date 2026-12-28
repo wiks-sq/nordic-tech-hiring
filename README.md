@@ -9,56 +9,51 @@ A new list every week: tech roles that employers published on their own job boar
 
 *In English: short Swedish pages on IT staffing firms, the longest-open IT jobs and tech roles missing from Platsbanken.*
 
-**Not on Platsbanken:** for 157 of the 204 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 27 December. We do not check LinkedIn.
+**Not on Platsbanken:** for 155 of the 201 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 28 December. We do not check LinkedIn.
 
-## Week of 14–20 December 2026
+## Week of 21–27 December 2026
 
-38 roles at 31 employers. Download: [CSV](editions/2026-12-21.csv). Also on the web, in [English](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic) and [Swedish](https://hiring.marginnotes.me/nordic-tech/sv/?ref=gh-nordic).
+29 roles at 21 employers. Download: [CSV](editions/2026-12-28.csv). Also on the web, in [English](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic) and [Swedish](https://hiring.marginnotes.me/nordic-tech/sv/?ref=gh-nordic).
 
 | Employer | Role | Place | Country |
 |---|---|---|---|
-| Ascom | [Technical Solution Architect](https://career.ascom.com/jobs/8910636-technical-solution-architect) | Göteborg | Sweden |
-| Avanza | [Security Engineer](https://career.avanza.se/jobs/8913041-security-engineer) | Stockholm | Sweden |
-| CSC – IT Center for Science | ~~Senior System Specialist~~ (no longer open) | Espoo | Finland |
-| Fenix Outdoor | [Infrastructure Specialist - Cloud Platform](https://career.fenixoutdoor.se/jobs/8911378-infrastructure-specialist-cloud-platform) | Själevad | Sweden |
-| Gapwaves | [Embedded Systems and Electronic Design Engineer](https://career.gapwaves.com/jobs/8911169-embedded-systems-and-electronic-design-engineer) | Göteborg | Sweden |
-| H&M Group | [Senior iOS Software Engineer](https://jobs.smartrecruiters.com/HMGroup/744000167812789) | Stockholm | Sweden |
-| Rebtel | [Backend Engineering Manager](https://job-boards.greenhouse.io/rebtel/jobs/8992249002) |  | Sweden |
-| Vattenfall | [2nd Line Threat Hunter & Detection Engineer](https://jobs.smartrecruiters.com/Vattenfall/744000167871978) | Stockholm | Sweden |
-| Vattenfall | [Data Analyst/Analytics Engineer - Vattenfall Eldistribution](https://jobs.smartrecruiters.com/Vattenfall/744000167846634) | Stockholm | Sweden |
-| Vattenfall | [Systemspecialist IT/OT- Vattenfall Eldistribution](https://jobs.smartrecruiters.com/Vattenfall/744000167866840) | Luleå | Sweden |
-| Aarke | [AI-Native Shopify Developer](https://career.aarke.com/jobs/8907376-ai-native-shopify-developer) | Stockholm | Sweden |
-| Bankdata | [Senior Platform Engineer](https://bankdata.teamtailor.com/jobs/8905028-senior-platform-engineer) | Fredericia | Denmark |
-| Bankdata | [Senior Software Developer](https://bankdata.teamtailor.com/jobs/8901524-senior-software-developer) | Silkeborg | Denmark |
-| Danske Spil | [Full stack-udvikler til Game Studio](https://karriere.danskespil.dk/jobs/8905623-full-stack-udvikler-til-game-studio) | Brøndby | Denmark |
-| Evidensia Djursjukvård | [Software Engineer – AI, Automation & Analytics](https://jobb.evidensia.se/jobs/8906644-software-engineer-ai-automation-analytics-till-evidensia) | Stockholm | Sweden |
-| Fenix Outdoor | [Data Engineer](https://career.fenixoutdoor.se/jobs/8902392-data-engineer) | Själevad | Sweden |
-| Inter IKEA Group | [Software Engineering Leader - Digital Automation](https://jobs.smartrecruiters.com/InterIKEAGroup/744000167618959) | Malmö | Sweden |
-| Sportradar | [Senior Software Engineer](https://jobs.smartrecruiters.com/Sportradar/744000167750409) | Trondheim | Norway |
-| Vattenfall | [IT-infrastrukturtekniker - KSU](https://jobs.smartrecruiters.com/Vattenfall/744000167615621) | Nyköping | Sweden |
-| Vattenfall | [Systemspecialist - Server och Applikationsdrift Vattenfall Eldistribution](https://jobs.smartrecruiters.com/Vattenfall/744000167739419) | Trollhättan | Sweden |
-| BEUMER Group | [SCADA-udvikler med el-teknisk viden - Aarhus/Aalborg](https://jobs.smartrecruiters.com/BEUMERGroup1/744000167514798) | Aarhus | Denmark |
-| Distance Technologies | [Lead / Senior HW Test Engineer](https://jobs.ashbyhq.com/distance/3dbf202a-68ee-4535-ad59-3aa4b4083da1) | Helsinki | Finland |
-| Heimstaden | [Data & Integration Architect](https://jobs.smartrecruiters.com/Heimstaden/744000167437339) | Oslo | Norway |
-| Joe & The Juice | [IT Manager - Global End Point and Infrastructure](https://job-boards.eu.greenhouse.io/jjdk/jobs/5072427101) | København | Denmark |
-| Neo4j | [Senior SOC Engineer](https://boards.greenhouse.io/neo4j/jobs/4736779006?gh_jid=4736779006) | Malmö | Sweden |
-| Wolt | [Senior Software Engineer, Support Engineering](https://job-boards.greenhouse.io/wolt/jobs/8262197) | Helsinki | Finland |
-| Bitrefill | [Lightning Developer](https://careers.bitrefill.com/jobs/8890545-lightning-developer) | Stockholm | Sweden |
-| Epidemic Sound | [Senior iOS Engineer](https://jobs.ashbyhq.com/epidemic-sound/5a284711-ffad-4fe0-99ce-6a6f03597a6f) | Stockholm | Sweden |
-| Etraveli Group | [Machine Learning Engineer](https://etraveligroup.teamtailor.com/jobs/8886750-machine-learning-engineer) | Göteborg | Sweden |
-| Formpipe | [Product Engineering Lead (Tech lead) – tekniskt ledarskap för samhällsviktiga produkter](https://career.formpipe.com/jobs/8886429-product-engineering-lead-tech-lead-tekniskt-ledarskap-for-samhallsviktiga-produkter) | Linköping | Sweden |
-| Inpay | [Senior Database Administrator](https://jobs.lever.co/inpay-2/a80c5d7c-ce59-435a-ab47-737ec8cd40bb) | København | Denmark |
-| Mozilla | [Senior Software Engineer, DOM LWS](https://job-boards.greenhouse.io/mozilla/jobs/8490136) | Remote | Sweden |
-| Tier1asset | [IT-tekniker](https://tier1asset.recruitee.com/o/it-tekniker) | Svenstrup | Denmark |
-| Bankdata | [Engineering Manager](https://bankdata.teamtailor.com/jobs/8882913-engineering-manager) | Fredericia | Denmark |
-| Cognite | [Engineering Manager - Knowledge Graph](https://job-boards.eu.greenhouse.io/cognite/jobs/5074082101) | Oslo | Norway |
-| Dormy | [Chief Technology Officer](https://dormy-1703084798.teamtailor.com/jobs/8884549-chief-technology-officer) | Örebro | Sweden |
-| Statkraft | [Senior Developer ServiceNow](https://jobs.smartrecruiters.com/Statkraft1/744000166934380) | Oslo | Norway |
-| Swish | [Platform Engineer - Engineering Enablement](https://getswish.teamtailor.com/jobs/8883969-platform-engineer-engineering-enablement) | Stockholm | Sweden |
+| Anfra | [Ohjelmistokehittäjä (6 kk määräaikainen)](https://anfra.teamtailor.com/jobs/8941055-ohjelmistokehittaja-6-kk-maaraaikainen) | Kempele | Finland |
+| ARK Bokhandel | [ARK søker Senior Frontend utvikler](https://arkbokhandel.teamtailor.com/jobs/8939137-ark-soker-senior-frontend-utvikler) | Oslo | Norway |
+| Centiro | [Data Scientist](https://career.centiro.com/jobs/8939031-data-scientist) | Borås | Sweden |
+| H&M Group | [Engineering Manager - AdTech & Social Activation](https://jobs.smartrecruiters.com/HMGroup/744000168701123) | Stockholm | Sweden |
+| H&M Group | [Senior Engineering Manager - Personalization & Customer Data](https://jobs.smartrecruiters.com/HMGroup/744000168700669) | Stockholm | Sweden |
+| Inter IKEA Group | [AI Engineer \| AI Management & Operational Excellence \| Data & AI](https://jobs.smartrecruiters.com/InterIKEAGroup/744000168721425) | Malmö | Sweden |
+| Inter IKEA Group | [AI Engineering Lead \| AI Management & Operational Excellence \| Data & AI](https://jobs.smartrecruiters.com/InterIKEAGroup/744000168721637) | Malmö | Sweden |
+| Statkraft | [Senior Software Developer - DevSecOps](https://jobs.smartrecruiters.com/Statkraft1/744000168720229) | Oslo | Norway |
+| Vattenfall | [Application Operations Engineer / Site Reliability Engineer](https://jobs.smartrecruiters.com/Vattenfall/744000168743579) | Stockholm | Sweden |
+| AVEVA | [SEE - 3D Panel Senior Developer](https://aveva.wd3.myworkdayjobs.com/ETAP_Careers/job/Copenhagen-Denmark/SEE---3D-Panel-Senior-Developer_R016033) | København | Denmark |
+| Bokio | [Software Engineer, Backend & Infrastructure](https://jobs.bokio.se/jobs/8936384-software-engineer-backend-infrastructure) | Göteborg | Sweden |
+| Bokio | [Software Engineer, Mobile](https://jobs.bokio.se/jobs/8936940-software-engineer-mobile) | Göteborg | Sweden |
+| Flower | [Staff Security Engineer](https://flower.teamtailor.com/jobs/8935099-staff-security-engineer) | Stockholm | Sweden |
+| Formpipe | [Seniora Platina-utvecklare – teknik som gör skillnad](https://career.formpipe.com/jobs/8936139-seniora-platina-utvecklare-teknik-som-gor-skillnad) | Stockholm | Sweden |
+| H&M Group | [Solution Architect - People](https://jobs.smartrecruiters.com/HMGroup/744000168375520) | Stockholm | Sweden |
+| NCC | [Analytics Engineer & Empowerment Lead](https://jobs.smartrecruiters.com/NCC/744000168486250) | Solna | Sweden |
+| Oura | [Senior Director, Software Engineering, Agentic DevX](https://job-boards.greenhouse.io/oura/jobs/4563476009) | Helsinki | Finland |
+| Tomra | [Engineering Manager](https://jobs.smartrecruiters.com/Tomra/744000168468159) | Asker | Norway |
+| Antaros Medical | [Software Developer](https://antarosmedical.teamtailor.com/jobs/8917108-software-developer) | Mölndal | Sweden |
+| Arcesium | [Staff Engineer - Platform](https://job-boards.greenhouse.io/arcesiumllc/jobs/5332945007) | Stockholm | Sweden |
+| Clavister | [Senior Security Architect - Defense](https://careers.clavister.com/jobs/8919018-senior-security-architect-defense) | Stockholm | Sweden |
+| Cognite | [Senior Security Engineer](https://job-boards.eu.greenhouse.io/cognite/jobs/5074078101) | Oslo | Norway |
+| Dittmar & Indrenius | [IT Specialist](https://dittmarindrenius.teamtailor.com/jobs/8916664-it-specialist) | Helsinki | Finland |
+| Etraveli Group | [Data & AI Operations Engineer](https://etraveligroup.teamtailor.com/jobs/8919959-data-ai-operations-engineer) | Göteborg | Sweden |
+| H&M Group | [Senior Cyber Security Architect](https://jobs.smartrecruiters.com/HMGroup/744000168197729) | Stockholm | Sweden |
+| H&M Group | [Senior Data Analyst](https://jobs.smartrecruiters.com/HMGroup/744000168226489) | Stockholm | Sweden |
+| Swish | [Platform Engineer - Infrastructure & Runtime](https://getswish.teamtailor.com/jobs/8918795-platform-engineer-infrastructure-runtime) | Stockholm | Sweden |
+| Vattenfall | [Senior SAP Enterprise Architect](https://jobs.smartrecruiters.com/Vattenfall/744000168273809) | Stockholm | Sweden |
+| Vattenfall | [Systemutvecklare - Regulated Asset Solutions](https://jobs.smartrecruiters.com/Vattenfall/744000168212519) | Forsmark | Sweden |
 
 **Recruiters:** this list holds one week. The full list of open roles is on [hiring.marginnotes.me/nordic-tech](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), with daily additions, filters, CSV and RSS: a free trial until 22 January 2027 (no account or card), then 29 EUR for 30 days. We run that site and this repository.
 
 **What it covers:** only employers on the job systems we read (Teamtailor, SmartRecruiters, Greenhouse, Recruitee, Lever, Ashby, Personio, Workable, Workday), so it is not the whole market. Employers were sorted by hand, and one agency may still slip through. An ad can close after our nightly check. The weekly edition is fixed; a role that has closed since is struck out.
+
+## Earlier weeks
+
+- 14–20 December 2026: 38 roles, [list](editions/2026-12-21.md), [CSV](editions/2026-12-21.csv)
 
 <!-- below: kept as is by the weekly update -->
 
