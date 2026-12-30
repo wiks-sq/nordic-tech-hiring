@@ -9,7 +9,7 @@ A new list every week: tech roles that employers published on their own job boar
 
 *In English: short Swedish pages on IT staffing firms, the longest-open IT jobs and tech roles missing from Platsbanken.*
 
-**Not on Platsbanken:** for 155 of the 202 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 29 December. We do not check LinkedIn.
+**Not on Platsbanken:** for 151 of the 199 open Swedish tech roles on the [full list](https://hiring.marginnotes.me/nordic-tech/?ref=gh-nordic), our automatic nightly check found no matching ad on Platsbanken on 30 December. We do not check LinkedIn.
 
 ## Week of 21–27 December 2026
 
@@ -42,7 +42,7 @@ A new list every week: tech roles that employers published on their own job boar
 | Dittmar & Indrenius | [IT Specialist](https://dittmarindrenius.teamtailor.com/jobs/8916664-it-specialist) | Helsinki | Finland |
 | Etraveli Group | [Data & AI Operations Engineer](https://etraveligroup.teamtailor.com/jobs/8919959-data-ai-operations-engineer) | Göteborg | Sweden |
 | H&M Group | [Senior Cyber Security Architect](https://jobs.smartrecruiters.com/HMGroup/744000168197729) | Stockholm | Sweden |
-| H&M Group | [Senior Data Analyst](https://jobs.smartrecruiters.com/HMGroup/744000168226489) | Stockholm | Sweden |
+| H&M Group | ~~Senior Data Analyst~~ (no longer open) | Stockholm | Sweden |
 | Swish | [Platform Engineer - Infrastructure & Runtime](https://getswish.teamtailor.com/jobs/8918795-platform-engineer-infrastructure-runtime) | Stockholm | Sweden |
 | Vattenfall | [Senior SAP Enterprise Architect](https://jobs.smartrecruiters.com/Vattenfall/744000168273809) | Stockholm | Sweden |
 | Vattenfall | [Systemutvecklare - Regulated Asset Solutions](https://jobs.smartrecruiters.com/Vattenfall/744000168212519) | Forsmark | Sweden |
